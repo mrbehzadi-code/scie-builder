@@ -1,7 +1,7 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3102,
+    "insufficient": 3104,
     "possible": 335,
     "probable": 14,
     "confirmed_by_human": 1,
@@ -52437,6 +52437,32 @@
     {
       "candidate_index": 3452,
       "name": "فیزیک هسته‌ای",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3453,
+      "name": "زرین کوب بر کتاب",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3454,
+      "name": "زرین‌کوب کتاب مشهور دو",
       "score": 10,
       "status": "insufficient",
       "reasons": [

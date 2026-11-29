@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3453,
+    "people": 3455,
     "academic_candidates": 1660,
     "regional_evidence": 595,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1618
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1620
     },
     "public_source_records": 3073,
-    "social_public_records": 1607
+    "social_public_records": 1609
   },
   "people": [
     {
@@ -76855,6 +76855,40 @@
       "type": "دانش و دانشگاه",
       "source": "کانال‌ها و گروه‌های عمومی تلگرام",
       "detail": "🎥 آقامیری، استاد فیزیک هسته‌ای: آژانس دارد از ما جاسوسی می‌کند؛ اگر قرار باشد NPT زمینهٔ جاسوسی را فراهم کند، باید به خروج از آن فکر کنیم @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "زرین کوب بر کتاب",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "اسلام چگونه وارد ایران شد؟ چند دهه پیش از آنکه آقای زرین‌کوب کتاب مشهور دو قرن سکوت را بنویسد، کتابی که با آن داستان‌های نحوه ورود اسلام[اعراب] به ایران جا افتاد. کتاب سال ۱۳۳۰ نوشته شد اما شش سال بعد یعنی ۱۳۳۶ نویسنده آرا خود را تغییر داد‌. گفت طی تحقیق به اسنادی دست یافته که ادعاهای قبلی را رد می‌کند‌‌. متاسفانه جریان ضداسلامی هیچ گاه به اصلاحات آقای زرین کوب بر کتاب خود اشاره نمی‌کنند. اما حمله به اسلام و داستان‌س",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "زرین‌کوب کتاب مشهور دو",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "اسلام چگونه وارد ایران شد؟ چند دهه پیش از آنکه آقای زرین‌کوب کتاب مشهور دو قرن سکوت را بنویسد، کتابی که با آن داستان‌های نحوه ورود اسلام[اعراب] به ایران جا افتاد. کتاب سال ۱۳۳۰ نوشته شد اما شش سال بعد یعنی ۱۳۳۶ نویسنده آرا خود را تغییر داد‌. گفت طی تحقیق به اسنادی دست یافته که ادعاهای قبلی را رد می‌کند‌‌. متاسفانه جریان ضداسلامی هیچ گاه به اصلاحات آقای زرین کوب بر کتاب خود اشاره نمی‌کنند. اما حمله به اسلام و داستان‌س",
       "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
       "evidence": [
         "public Telegram preview",

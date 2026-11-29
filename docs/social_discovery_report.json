@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T09:25:52Z",
+  "generated_at": "2026-11-29T09:22:27Z",
   "target": 5000,
-  "pool_size": 3453,
-  "new_records": 0,
+  "pool_size": 3455,
+  "new_records": 2,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
     "Lead-guided OpenAlex Discovery": 23,
@@ -10,7 +10,7 @@
     "دانشگاه‌های داخلی و خارجی": 1,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1618
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1620
   },
   "telegram": [
     {
@@ -34,7 +34,7 @@
     {
       "url": "https://t.me/s/ardakaneemrooz_ir",
       "pages": 240,
-      "records": 419,
+      "records": 421,
       "status": "ok"
     },
     {
