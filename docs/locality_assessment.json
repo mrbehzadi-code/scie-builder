@@ -1,8 +1,8 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3104,
-    "possible": 335,
+    "insufficient": 3106,
+    "possible": 336,
     "probable": 14,
     "confirmed_by_human": 1,
     "confirmed": 1
@@ -52466,6 +52466,53 @@
       "score": 10,
       "status": "insufficient",
       "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3455,
+      "name": "حسین افخمی اردکانی",
+      "score": 18,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "نام یا نام خانوادگی اردکانی (نشانهٔ ضعیف)",
+          "weight": 8
+        },
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3456,
+      "name": "حسین افخمی شاعر پیشکسوت",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3457,
+      "name": "محمدحسن صدرالدّینی به عنوان",
+      "score": 35,
+      "status": "possible",
+      "reasons": [
+        {
+          "signal": "شهرستان اردکان",
+          "weight": 25
+        },
         {
           "signal": "حداقل سه میدان مستقل",
           "weight": 10
