@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "metrics": {
-    "candidate_records": 3455,
-    "canonical_entities": 3441,
+    "candidate_records": 3458,
+    "canonical_entities": 3444,
     "records_collapsed": 14,
     "same_person_pairs_applied": 14,
     "multi_record_entities": 14,
@@ -3463,7 +3463,10 @@
     "3451": "scie-entity-03438",
     "3452": "scie-entity-03439",
     "3453": "scie-entity-03440",
-    "3454": "scie-entity-03441"
+    "3454": "scie-entity-03441",
+    "3455": "scie-entity-03442",
+    "3456": "scie-entity-03443",
+    "3457": "scie-entity-03444"
   },
   "entities": [
     {
@@ -104966,6 +104969,93 @@
       "primary_name": "زرین‌کوب کتاب مشهور دو",
       "aliases": [
         "زرین‌کوب کتاب مشهور دو"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03442",
+      "candidate_indexes": [
+        3455
+      ],
+      "record_count": 1,
+      "primary_name": "حسین افخمی اردکانی",
+      "aliases": [
+        "حسین افخمی اردکانی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/Pourdehghan_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03443",
+      "candidate_indexes": [
+        3456
+      ],
+      "record_count": 1,
+      "primary_name": "حسین افخمی شاعر پیشکسوت",
+      "aliases": [
+        "حسین افخمی شاعر پیشکسوت"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/Pourdehghan_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03444",
+      "candidate_indexes": [
+        3457
+      ],
+      "record_count": 1,
+      "primary_name": "محمدحسن صدرالدّینی به عنوان",
+      "aliases": [
+        "محمدحسن صدرالدّینی به عنوان"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
