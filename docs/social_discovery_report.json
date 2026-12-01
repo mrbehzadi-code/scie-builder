@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T10:30:35Z",
+  "generated_at": "2026-12-01T18:07:26Z",
   "target": 5000,
-  "pool_size": 3458,
-  "new_records": 3,
+  "pool_size": 3462,
+  "new_records": 4,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
     "Lead-guided OpenAlex Discovery": 23,
@@ -10,7 +10,7 @@
     "دانشگاه‌های داخلی و خارجی": 1,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1623
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1627
   },
   "telegram": [
     {
@@ -34,7 +34,7 @@
     {
       "url": "https://t.me/s/ardakaneemrooz_ir",
       "pages": 240,
-      "records": 417,
+      "records": 421,
       "status": "ok"
     },
     {
@@ -147,7 +147,7 @@
     {
       "platform": "instagram",
       "url": "http://instagram.com/_u/khamenei_ir",
-      "result": "HTTP Error 429: Too Many Requests"
+      "result": "HTTP Error 500: Internal Server Error"
     },
     {
       "platform": "instagram",
