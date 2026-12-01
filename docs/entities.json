@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "metrics": {
-    "candidate_records": 3458,
-    "canonical_entities": 3444,
+    "candidate_records": 3462,
+    "canonical_entities": 3448,
     "records_collapsed": 14,
     "same_person_pairs_applied": 14,
     "multi_record_entities": 14,
@@ -3466,7 +3466,11 @@
     "3454": "scie-entity-03441",
     "3455": "scie-entity-03442",
     "3456": "scie-entity-03443",
-    "3457": "scie-entity-03444"
+    "3457": "scie-entity-03444",
+    "3458": "scie-entity-03445",
+    "3459": "scie-entity-03446",
+    "3460": "scie-entity-03447",
+    "3461": "scie-entity-03448"
   },
   "entities": [
     {
@@ -105056,6 +105060,122 @@
       "primary_name": "محمدحسن صدرالدّینی به عنوان",
       "aliases": [
         "محمدحسن صدرالدّینی به عنوان"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03445",
+      "candidate_indexes": [
+        3458
+      ],
+      "record_count": 1,
+      "primary_name": "محمد شمالی",
+      "aliases": [
+        "محمد شمالی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03446",
+      "candidate_indexes": [
+        3459
+      ],
+      "record_count": 1,
+      "primary_name": "امیرحسین حسینی تحلیلگر مسائل",
+      "aliases": [
+        "امیرحسین حسینی تحلیلگر مسائل"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03447",
+      "candidate_indexes": [
+        3460
+      ],
+      "record_count": 1,
+      "primary_name": "پزشکیان آیا از سفر",
+      "aliases": [
+        "پزشکیان آیا از سفر"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03448",
+      "candidate_indexes": [
+        3461
+      ],
+      "record_count": 1,
+      "primary_name": "پورمحمدی پارسال خودش رسما",
+      "aliases": [
+        "پورمحمدی پارسال خودش رسما"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
