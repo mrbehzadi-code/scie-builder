@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3462,
-    "academic_candidates": 1660,
+    "people": 3465,
+    "academic_candidates": 1662,
     "regional_evidence": 595,
     "sources": {
       "GitHub Discovery": 65,
       "Lead-guided OpenAlex Discovery": 23,
-      "OpenAlex Discovery": 1637,
+      "OpenAlex Discovery": 1639,
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1627
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1628
     },
-    "public_source_records": 3078,
-    "social_public_records": 1616
+    "public_source_records": 3084,
+    "social_public_records": 1617
   },
   "people": [
     {
@@ -77008,6 +77008,57 @@
       "type": "پزشکی و سلامت",
       "source": "کانال‌ها و گروه‌های عمومی تلگرام",
       "detail": "🎥 آقای پورمحمدی پارسال خودش رسما گفت بودجه را طوری نوشته‌ایم که ۴۰ درصد تورم قطعی دارد، پس نمی‌توانند کل تورم فعلی را به گردن جنگ بیندازند دکتر امیرحسین حسینی تحلیلگر مسائل اقتصادی: 🔹️ رشد اقتصادی مثبت پنج درصد در پایان دولت شهید رئیسی در دولت پزشکیان و دقیقا قبل از شروع جنگ به صفر رسید و اصلا نمی‌توان آن را به جنگ مربوط کرد. تورم تولیدکننده در پایان دولت شهید رئیسی ۲۳ درصد بود ولی قبل از شروع جنگ در دولت پزشکیان ناگ",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "Ardakan Uiversity",
+      "type": "کاندیدای پژوهشی",
+      "source": "OpenAlex Discovery",
+      "detail": "1 اثر علمی",
+      "location": "—",
+      "evidence": [
+        "OpenAlex author search",
+        "query: ardakan",
+        "public author profile"
+      ],
+      "url": "https://openalex.org/A5165362265",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "locality_claim": "surname_or_profile_signal_not_confirmed",
+      "public_evidence_score": 55
+    },
+    {
+      "name": "Javad Taghipour Ardakani",
+      "type": "کاندیدای پژوهشی",
+      "source": "OpenAlex Discovery",
+      "detail": "1 اثر علمی",
+      "location": "—",
+      "evidence": [
+        "OpenAlex author search",
+        "query: ardakani",
+        "public author profile"
+      ],
+      "url": "https://openalex.org/A5165280452",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "locality_claim": "surname_or_profile_signal_not_confirmed",
+      "public_evidence_score": 55
+    },
+    {
+      "name": "رئیس‌جمهور که منتقدان نمایش",
+      "type": "مدیریت و جامعه",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "آیا آقای رئیس‌جمهور که منتقدان نمایش مضحک اتاق تاریک را با آن الفاظ زشت خطاب کرد جرأت می‌کند همان کلمات را درباره دوست و برادرش الهام علی‌اف تکرار کند یا فریادش فقط بر سر مردم خودش بلند است؟ @ardakaneemrooz_ir",
       "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
       "evidence": [
         "public Telegram preview",
