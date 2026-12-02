@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01",
-  "candidate_count": 3462,
+  "generated_at": "2026-12-02",
+  "candidate_count": 3465,
   "metrics": {
-    "openalex_skipped": 1653,
-    "unsupported_or_missing_id": 1737,
+    "openalex_skipped": 1655,
+    "unsupported_or_missing_id": 1738,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3390
+    "skipped_total": 3393
   },
   "failures": {},
   "profiles": [
@@ -30248,6 +30248,33 @@
     {
       "candidate_index": 3461,
       "name": "پورمحمدی پارسال خودش رسما",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3462,
+      "name": "Ardakan Uiversity",
+      "provider": "OpenAlex",
+      "status": "skipped",
+      "data": {
+        "provider": "OpenAlex",
+        "skipped": "OPENALEX_API_KEY not configured and no cached academic record"
+      }
+    },
+    {
+      "candidate_index": 3463,
+      "name": "Javad Taghipour Ardakani",
+      "provider": "OpenAlex",
+      "status": "skipped",
+      "data": {
+        "provider": "OpenAlex",
+        "skipped": "OPENALEX_API_KEY not configured and no cached academic record"
+      }
+    },
+    {
+      "candidate_index": 3464,
+      "name": "رئیس‌جمهور که منتقدان نمایش",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}

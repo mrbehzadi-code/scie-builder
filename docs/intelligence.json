@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-01",
-  "candidate_count": 3462,
+  "generated_at": "2026-12-02",
+  "candidate_count": 3465,
   "metrics": {
-    "unique_name_keys": 3366,
+    "unique_name_keys": 3369,
     "possible_duplicate_groups": 91,
     "variant_duplicate_groups": 21,
     "stable_identifier_duplicate_groups": 14,
     "quality_strong": 5,
-    "quality_medium": 3370,
+    "quality_medium": 3373,
     "quality_weak": 87,
     "shared_organization_groups": 101,
     "shared_location_groups": 7,
-    "evidence_items": 8099,
+    "evidence_items": 8107,
     "organizations_detected": 235,
     "locations_detected": 11
   },
   "sources": {
-    "OpenAlex Discovery": 1637,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1627,
+    "OpenAlex Discovery": 1639,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1628,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub Discovery": 65,
@@ -25,7 +25,7 @@
     "Lead-guided OpenAlex Discovery": 23
   },
   "capacity_types": {
-    "کاندیدای پژوهشی": 1634,
+    "کاندیدای پژوهشی": 1636,
     "ورزش / والیبال": 8,
     "سایر": 86,
     "فنی / دانش‌بنیان": 1,
@@ -53,7 +53,7 @@
     "کارآفرینی / صنایع غذایی": 1,
     "کاندیدای کشف از سرنخ": 22,
     "پزشکی و سلامت": 777,
-    "مدیریت و جامعه": 125,
+    "مدیریت و جامعه": 126,
     "فرهنگ و هنر": 22,
     "فنی و مهندسی": 111,
     "ظرفیت اجتماعی": 208,
@@ -61,9 +61,9 @@
     "کاندیدای معرفی‌شده به اطلس": 1
   },
   "evidence_types": {
-    "OpenAlex author search": 1634,
-    "query: ardakan": 60,
-    "query: ardakani": 1094,
+    "OpenAlex author search": 1636,
+    "query: ardakan": 61,
+    "query: ardakani": 1095,
     "Public sports report": 10,
     "Ardakan tag in competition roster": 10,
     "Public LinkedIn profile": 2,
@@ -125,12 +125,12 @@
     "query: بهزادی مقدم": 5,
     "lead: محمود فرزان": 1,
     "query: محمود فرزان": 1,
-    "public Telegram preview": 1616,
+    "public Telegram preview": 1617,
     "Ardakan keyword in same public post": 594,
-    "public author profile": 1345,
+    "public author profile": 1347,
     "lead: دشتی اردکانی": 1,
     "query: دشتی اردکانی": 1,
-    "professional name in an Ardakan-focused public channel": 1022
+    "professional name in an Ardakan-focused public channel": 1023
   },
   "possible_duplicates": [
     {
@@ -55601,6 +55601,52 @@
         "location",
         "named_source"
       ]
+    },
+    {
+      "candidate_index": 3462,
+      "score": 50,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3463,
+      "score": 50,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3464,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
     }
   ],
   "organization_links": [
@@ -58666,9 +58712,10 @@
         3458,
         3459,
         3460,
-        3461
+        3461,
+        3464
       ],
-      "count": 1616
+      "count": 1617
     }
   ],
   "notice": "Signals are analytical candidates, not verified identities or relationships."

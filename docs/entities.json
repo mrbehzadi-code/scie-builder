@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "metrics": {
-    "candidate_records": 3462,
-    "canonical_entities": 3448,
+    "candidate_records": 3465,
+    "canonical_entities": 3451,
     "records_collapsed": 14,
     "same_person_pairs_applied": 14,
     "multi_record_entities": 14,
@@ -3470,7 +3470,10 @@
     "3458": "scie-entity-03445",
     "3459": "scie-entity-03446",
     "3460": "scie-entity-03447",
-    "3461": "scie-entity-03448"
+    "3461": "scie-entity-03448",
+    "3462": "scie-entity-03449",
+    "3463": "scie-entity-03450",
+    "3464": "scie-entity-03451"
   },
   "entities": [
     {
@@ -105176,6 +105179,93 @@
       "primary_name": "پورمحمدی پارسال خودش رسما",
       "aliases": [
         "پورمحمدی پارسال خودش رسما"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03449",
+      "candidate_indexes": [
+        3462
+      ],
+      "record_count": 1,
+      "primary_name": "Ardakan Uiversity",
+      "aliases": [
+        "Ardakan Uiversity"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5165362265"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5165362265"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03450",
+      "candidate_indexes": [
+        3463
+      ],
+      "record_count": 1,
+      "primary_name": "Javad Taghipour Ardakani",
+      "aliases": [
+        "Javad Taghipour Ardakani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5165280452"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5165280452"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03451",
+      "candidate_indexes": [
+        3464
+      ],
+      "record_count": 1,
+      "primary_name": "رئیس‌جمهور که منتقدان نمایش",
+      "aliases": [
+        "رئیس‌جمهور که منتقدان نمایش"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
