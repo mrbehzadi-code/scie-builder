@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T23:21:13Z",
+  "generated_at": "2026-12-04T02:32:07Z",
   "target": 5000,
-  "pool_size": 3465,
-  "new_records": 1,
+  "pool_size": 3482,
+  "new_records": 0,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
     "Lead-guided OpenAlex Discovery": 23,
-    "OpenAlex Discovery": 1639,
+    "OpenAlex Discovery": 1656,
     "دانشگاه‌های داخلی و خارجی": 1,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
@@ -34,7 +34,7 @@
     {
       "url": "https://t.me/s/ardakaneemrooz_ir",
       "pages": 240,
-      "records": 419,
+      "records": 417,
       "status": "ok"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "url": "https://t.me/s/Pourdehghan_ir",
-      "pages": 227,
+      "pages": 228,
       "records": 196,
       "status": "ok"
     }
@@ -797,7 +797,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4529",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -942,7 +942,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4607",
-      "result": "no person name in public metadata"
+      "result": "HTTP Error 429: Too Many Requests"
     },
     {
       "platform": "eitaa",
