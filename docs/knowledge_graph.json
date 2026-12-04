@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-04",
   "metrics": {
-    "nodes": 3785,
-    "edges": 11070,
-    "connected_entities": 3451,
+    "nodes": 3803,
+    "edges": 11135,
+    "connected_entities": 3468,
     "isolated_entities": 0,
-    "canonical_entity_count": 3451,
+    "canonical_entity_count": 3468,
     "node_types": {
-      "entity": 3451,
-      "organization": 273,
+      "entity": 3468,
+      "organization": 274,
       "source": 9,
       "capacity": 33,
       "location": 19
     },
     "relations": {
-      "AFFILIATED_WITH": 862,
-      "EVIDENCED_BY": 5164,
-      "HAS_CAPACITY_TYPE": 3367,
+      "AFFILIATED_WITH": 876,
+      "EVIDENCED_BY": 5198,
+      "HAS_CAPACITY_TYPE": 3384,
       "LOCATED_IN": 1677
     }
   },
@@ -25,12 +25,12 @@
       {
         "id": "organization:ebd34d5cd5d3",
         "label": "Shahid Sadoughi University of Medical Sciences and Health Services",
-        "degree": 76
+        "degree": 84
       },
       {
         "id": "organization:56d823efe478",
         "label": "Yazd University",
-        "degree": 56
+        "degree": 57
       },
       {
         "id": "organization:97353aa4a13b",
@@ -40,7 +40,7 @@
       {
         "id": "organization:c39ec469a1eb",
         "label": "University of Tehran",
-        "degree": 32
+        "degree": 33
       },
       {
         "id": "organization:f558c45c3a5e",
@@ -60,7 +60,7 @@
       {
         "id": "organization:8f72a52328bd",
         "label": "Islamic Azad University, Yazd",
-        "degree": 18
+        "degree": 19
       },
       {
         "id": "organization:527a861889c5",
@@ -179,17 +179,17 @@
       {
         "id": "source:0b6134681dd8",
         "label": "OpenAlex",
-        "degree": 1650
+        "degree": 1667
+      },
+      {
+        "id": "source:104147cf83b0",
+        "label": "OpenAlex Discovery",
+        "degree": 1644
       },
       {
         "id": "source:15e9d11698e9",
         "label": "کانال‌ها و گروه‌های عمومی تلگرام",
         "degree": 1628
-      },
-      {
-        "id": "source:104147cf83b0",
-        "label": "OpenAlex Discovery",
-        "degree": 1627
       },
       {
         "id": "source:12acb04d4d6f",
@@ -227,7 +227,7 @@
       {
         "id": "capacity:02a9cb0e3585",
         "label": "کاندیدای پژوهشی",
-        "degree": 1624
+        "degree": 1641
       },
       {
         "id": "capacity:b75af9371c57",
@@ -304,166 +304,43 @@
   "preview": {
     "nodes": [
       {
-        "id": "entity:scie-entity-00435",
+        "id": "entity:scie-entity-00323",
         "type": "entity",
-        "label": "Negar Davari Ardakani",
-        "entity_id": "scie-entity-00435",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
+        "label": "Abolfazl Kamali Ardakani",
+        "entity_id": "scie-entity-00323",
+        "record_count": 2,
+        "identity_status": "SAME_PERSON_STABLE_EVIDENCE",
         "degree": 5
       },
       {
-        "id": "location:46aeacd63622",
-        "type": "location",
-        "label": "Ardakan, Yazd, Iran",
-        "degree": 7
-      },
-      {
-        "id": "organization:527a861889c5",
+        "id": "organization:7ee2d0e623d5",
         "type": "organization",
-        "label": "Shahid Beheshti University of Medical Sciences",
-        "degree": 18
-      },
-      {
-        "id": "entity:scie-entity-00350",
-        "type": "entity",
-        "label": "Alireza Haerian",
-        "entity_id": "scie-entity-00350",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 8
-      },
-      {
-        "id": "entity:scie-entity-00372",
-        "type": "entity",
-        "label": "Behzad Ardakani",
-        "entity_id": "scie-entity-00372",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
+        "label": "Ferdowsi University of Mashhad",
         "degree": 5
-      },
-      {
-        "id": "entity:scie-entity-00403",
-        "type": "entity",
-        "label": "Hamed",
-        "entity_id": "scie-entity-00403",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 5
-      },
-      {
-        "id": "entity:scie-entity-01457",
-        "type": "entity",
-        "label": "A. Toosi-Ardakani",
-        "entity_id": "scie-entity-01457",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "organization:bf76b4002eb7",
-        "type": "organization",
-        "label": "Iran University of Science and Technology",
-        "degree": 6
-      },
-      {
-        "id": "entity:scie-entity-00968",
-        "type": "entity",
-        "label": "A. R. Mahboobi Ardakani",
-        "entity_id": "scie-entity-00968",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "entity:scie-entity-01192",
-        "type": "entity",
-        "label": "Abbas Dehestani Ardakani",
-        "entity_id": "scie-entity-01192",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "organization:56d823efe478",
-        "type": "organization",
-        "label": "Yazd University",
-        "degree": 56
-      },
-      {
-        "id": "entity:scie-entity-01167",
-        "type": "entity",
-        "label": "A Torabi Ardakani",
-        "entity_id": "scie-entity-01167",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "entity:scie-entity-01206",
-        "type": "entity",
-        "label": "A Haerian Ardakani",
-        "entity_id": "scie-entity-01206",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "source:104147cf83b0",
-        "type": "source",
-        "label": "OpenAlex Discovery",
-        "degree": 1627
-      },
-      {
-        "id": "entity:scie-entity-01203",
-        "type": "entity",
-        "label": "Abass Paydar Ardakani",
-        "entity_id": "scie-entity-01203",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "source:0b6134681dd8",
-        "type": "source",
-        "label": "OpenAlex",
-        "degree": 1650
-      },
-      {
-        "id": "entity:scie-entity-01254",
-        "type": "entity",
-        "label": "A. Beiki-Ardakani",
-        "entity_id": "scie-entity-01254",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "entity:scie-entity-00001",
-        "type": "entity",
-        "label": "A Firozabadi Ardakan",
-        "entity_id": "scie-entity-00001",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "organization:62d36527c6f4",
-        "type": "organization",
-        "label": "Islamic Azad University, Tehran",
-        "degree": 10
-      },
-      {
-        "id": "organization:c39ec469a1eb",
-        "type": "organization",
-        "label": "University of Tehran",
-        "degree": 32
       },
       {
         "id": "entity:scie-entity-01274",
         "type": "entity",
         "label": "A Ardakani",
         "entity_id": "scie-entity-01274",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-00750",
+        "type": "entity",
+        "label": "A.R. Okhovatian-Ardakani",
+        "entity_id": "scie-entity-00750",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-03463",
+        "type": "entity",
+        "label": "A Shojaaddiny Ardekani",
+        "entity_id": "scie-entity-03463",
         "record_count": 1,
         "identity_status": "SINGLE_CANDIDATE",
         "degree": 4
@@ -478,43 +355,232 @@
         "degree": 4
       },
       {
-        "id": "entity:scie-entity-00346",
+        "id": "entity:scie-entity-00372",
         "type": "entity",
-        "label": "Ali Reza Kamali",
-        "entity_id": "scie-entity-00346",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 41
-      },
-      {
-        "id": "organization:b08c3b55c4cb",
-        "type": "organization",
-        "label": "Shiraz University",
-        "degree": 12
-      },
-      {
-        "id": "entity:scie-entity-00349",
-        "type": "entity",
-        "label": "Alireza Dashti",
-        "entity_id": "scie-entity-00349",
+        "label": "Behzad Ardakani",
+        "entity_id": "scie-entity-00372",
         "record_count": 1,
         "identity_status": "SINGLE_CANDIDATE",
         "degree": 5
       },
       {
-        "id": "organization:5caed56b8cd2",
-        "type": "organization",
-        "label": "Kerman University of Medical Sciences",
-        "degree": 9
+        "id": "capacity:e65f122a85d1",
+        "type": "capacity",
+        "label": "پروفایل فنی",
+        "degree": 60
       },
       {
-        "id": "entity:scie-entity-00354",
+        "id": "source:0b6134681dd8",
+        "type": "source",
+        "label": "OpenAlex",
+        "degree": 1667
+      },
+      {
+        "id": "entity:scie-entity-00697",
         "type": "entity",
-        "label": "Amirho3ein Roustaei",
-        "entity_id": "scie-entity-00354",
+        "label": "A. Haerian Ardakani",
+        "entity_id": "scie-entity-00697",
         "record_count": 1,
         "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-00718",
+        "type": "entity",
+        "label": "A. Fattahi Ardakani",
+        "entity_id": "scie-entity-00718",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-00855",
+        "type": "entity",
+        "label": "A.R. Shaker Ardakani",
+        "entity_id": "scie-entity-00855",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-00383",
+        "type": "entity",
+        "label": "Saba Ardakani",
+        "entity_id": "scie-entity-00383",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 5
+      },
+      {
+        "id": "capacity:9397ab556786",
+        "type": "capacity",
+        "label": "پروفایل وب",
+        "degree": 5
+      },
+      {
+        "id": "entity:scie-entity-00076",
+        "type": "entity",
+        "label": "Hossein Davari Ardakani",
+        "entity_id": "scie-entity-00076",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 7
+      },
+      {
+        "id": "organization:65a3a03aefad",
+        "type": "organization",
+        "label": "Isfahan University of Technology",
         "degree": 6
+      },
+      {
+        "id": "entity:scie-entity-00731",
+        "type": "entity",
+        "label": "A. H. Sharafian Ardakani",
+        "entity_id": "scie-entity-00731",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-01085",
+        "type": "entity",
+        "label": "A. Beheshti Ardakani",
+        "entity_id": "scie-entity-01085",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "organization:bf76b4002eb7",
+        "type": "organization",
+        "label": "Iran University of Science and Technology",
+        "degree": 6
+      },
+      {
+        "id": "entity:scie-entity-00811",
+        "type": "entity",
+        "label": "A A Kamali Ardakani",
+        "entity_id": "scie-entity-00811",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-01457",
+        "type": "entity",
+        "label": "A. Toosi-Ardakani",
+        "entity_id": "scie-entity-01457",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-00002",
+        "type": "entity",
+        "label": "A Yasini Ardakani",
+        "entity_id": "scie-entity-00002",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-00435",
+        "type": "entity",
+        "label": "Negar Davari Ardakani",
+        "entity_id": "scie-entity-00435",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 5
+      },
+      {
+        "id": "entity:scie-entity-01167",
+        "type": "entity",
+        "label": "A Torabi Ardakani",
+        "entity_id": "scie-entity-01167",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "organization:c39ec469a1eb",
+        "type": "organization",
+        "label": "University of Tehran",
+        "degree": 33
+      },
+      {
+        "id": "organization:ebd34d5cd5d3",
+        "type": "organization",
+        "label": "Shahid Sadoughi University of Medical Sciences and Health Services",
+        "degree": 84
+      },
+      {
+        "id": "organization:527a861889c5",
+        "type": "organization",
+        "label": "Shahid Beheshti University of Medical Sciences",
+        "degree": 18
+      },
+      {
+        "id": "organization:be9b8f26bfd6",
+        "type": "organization",
+        "label": "Shahid Beheshti University",
+        "degree": 12
+      },
+      {
+        "id": "source:7489967b72bb",
+        "type": "source",
+        "label": "GitHub Discovery",
+        "degree": 63
+      },
+      {
+        "id": "organization:8f72a52328bd",
+        "type": "organization",
+        "label": "Islamic Azad University, Yazd",
+        "degree": 19
+      },
+      {
+        "id": "organization:c2aec630fe69",
+        "type": "organization",
+        "label": "Amirkabir University of Technology",
+        "degree": 10
+      },
+      {
+        "id": "entity:scie-entity-00968",
+        "type": "entity",
+        "label": "A. R. Mahboobi Ardakani",
+        "entity_id": "scie-entity-00968",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "entity:scie-entity-00001",
+        "type": "entity",
+        "label": "A Firozabadi Ardakan",
+        "entity_id": "scie-entity-00001",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "organization:56d823efe478",
+        "type": "organization",
+        "label": "Yazd University",
+        "degree": 57
+      },
+      {
+        "id": "entity:scie-entity-01005",
+        "type": "entity",
+        "label": "A. Fadavi-Ardakani",
+        "entity_id": "scie-entity-01005",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "source:104147cf83b0",
+        "type": "source",
+        "label": "OpenAlex Discovery",
+        "degree": 1644
       },
       {
         "id": "entity:scie-entity-00328",
@@ -526,9 +592,36 @@
         "degree": 6
       },
       {
-        "id": "source:7489967b72bb",
+        "id": "entity:scie-entity-00346",
+        "type": "entity",
+        "label": "Ali Reza Kamali",
+        "entity_id": "scie-entity-00346",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 41
+      },
+      {
+        "id": "entity:scie-entity-00060",
+        "type": "entity",
+        "label": "Hamed Davari‐Ardakani",
+        "entity_id": "scie-entity-00060",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 6
+      },
+      {
+        "id": "entity:scie-entity-03464",
+        "type": "entity",
+        "label": "A Hakimzadeh",
+        "entity_id": "scie-entity-03464",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 4
+      },
+      {
+        "id": "source:100a0a932e27",
         "type": "source",
-        "label": "GitHub Discovery",
+        "label": "GitHub",
         "degree": 63
       },
       {
@@ -541,133 +634,13 @@
         "degree": 4
       },
       {
-        "id": "entity:scie-entity-00060",
+        "id": "entity:scie-entity-01206",
         "type": "entity",
-        "label": "Hamed Davari‐Ardakani",
-        "entity_id": "scie-entity-00060",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 6
-      },
-      {
-        "id": "entity:scie-entity-00323",
-        "type": "entity",
-        "label": "Abolfazl Kamali Ardakani",
-        "entity_id": "scie-entity-00323",
-        "record_count": 2,
-        "identity_status": "SAME_PERSON_STABLE_EVIDENCE",
-        "degree": 5
-      },
-      {
-        "id": "entity:scie-entity-01005",
-        "type": "entity",
-        "label": "A. Fadavi-Ardakani",
-        "entity_id": "scie-entity-01005",
+        "label": "A Haerian Ardakani",
+        "entity_id": "scie-entity-01206",
         "record_count": 1,
         "identity_status": "SINGLE_CANDIDATE",
         "degree": 4
-      },
-      {
-        "id": "organization:ebd34d5cd5d3",
-        "type": "organization",
-        "label": "Shahid Sadoughi University of Medical Sciences and Health Services",
-        "degree": 76
-      },
-      {
-        "id": "entity:scie-entity-00002",
-        "type": "entity",
-        "label": "A Yasini Ardakani",
-        "entity_id": "scie-entity-00002",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "organization:0fd4093a61e1",
-        "type": "organization",
-        "label": "Isfahan University of Medical Sciences",
-        "degree": 14
-      },
-      {
-        "id": "entity:scie-entity-00750",
-        "type": "entity",
-        "label": "A.R. Okhovatian-Ardakani",
-        "entity_id": "scie-entity-00750",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "entity:scie-entity-00731",
-        "type": "entity",
-        "label": "A. H. Sharafian Ardakani",
-        "entity_id": "scie-entity-00731",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "source:100a0a932e27",
-        "type": "source",
-        "label": "GitHub",
-        "degree": 63
-      },
-      {
-        "id": "entity:scie-entity-00811",
-        "type": "entity",
-        "label": "A A Kamali Ardakani",
-        "entity_id": "scie-entity-00811",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "entity:scie-entity-00697",
-        "type": "entity",
-        "label": "A. Haerian Ardakani",
-        "entity_id": "scie-entity-00697",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "organization:65a9a7730fe7",
-        "type": "organization",
-        "label": "Iran University of Medical Sciences",
-        "degree": 14
-      },
-      {
-        "id": "organization:8f72a52328bd",
-        "type": "organization",
-        "label": "Islamic Azad University, Yazd",
-        "degree": 18
-      },
-      {
-        "id": "organization:c2aec630fe69",
-        "type": "organization",
-        "label": "Amirkabir University of Technology",
-        "degree": 10
-      },
-      {
-        "id": "capacity:02a9cb0e3585",
-        "type": "capacity",
-        "label": "کاندیدای پژوهشی",
-        "degree": 1624
-      },
-      {
-        "id": "entity:scie-entity-01085",
-        "type": "entity",
-        "label": "A. Beheshti Ardakani",
-        "entity_id": "scie-entity-01085",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "organization:be9b8f26bfd6",
-        "type": "organization",
-        "label": "Shahid Beheshti University",
-        "degree": 12
       },
       {
         "id": "entity:scie-entity-00003",
@@ -679,25 +652,67 @@
         "degree": 4
       },
       {
-        "id": "capacity:9397ab556786",
-        "type": "capacity",
-        "label": "پروفایل وب",
-        "degree": 5
-      },
-      {
-        "id": "organization:65a3a03aefad",
-        "type": "organization",
-        "label": "Isfahan University of Technology",
+        "id": "entity:scie-entity-00354",
+        "type": "entity",
+        "label": "Amirho3ein Roustaei",
+        "entity_id": "scie-entity-00354",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
         "degree": 6
       },
       {
-        "id": "entity:scie-entity-00855",
+        "id": "location:46aeacd63622",
+        "type": "location",
+        "label": "Ardakan, Yazd, Iran",
+        "degree": 7
+      },
+      {
+        "id": "organization:0fd4093a61e1",
+        "type": "organization",
+        "label": "Isfahan University of Medical Sciences",
+        "degree": 14
+      },
+      {
+        "id": "entity:scie-entity-00403",
         "type": "entity",
-        "label": "A.R. Shaker Ardakani",
-        "entity_id": "scie-entity-00855",
+        "label": "Hamed",
+        "entity_id": "scie-entity-00403",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 5
+      },
+      {
+        "id": "entity:scie-entity-01254",
+        "type": "entity",
+        "label": "A. Beiki-Ardakani",
+        "entity_id": "scie-entity-01254",
         "record_count": 1,
         "identity_status": "SINGLE_CANDIDATE",
         "degree": 4
+      },
+      {
+        "id": "capacity:02a9cb0e3585",
+        "type": "capacity",
+        "label": "کاندیدای پژوهشی",
+        "degree": 1641
+      },
+      {
+        "id": "entity:scie-entity-00349",
+        "type": "entity",
+        "label": "Alireza Dashti",
+        "entity_id": "scie-entity-00349",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 5
+      },
+      {
+        "id": "entity:scie-entity-00350",
+        "type": "entity",
+        "label": "Alireza Haerian",
+        "entity_id": "scie-entity-00350",
+        "record_count": 1,
+        "identity_status": "SINGLE_CANDIDATE",
+        "degree": 8
       },
       {
         "id": "organization:b166a3607883",
@@ -706,49 +721,28 @@
         "degree": 5
       },
       {
-        "id": "entity:scie-entity-00383",
-        "type": "entity",
-        "label": "Saba Ardakani",
-        "entity_id": "scie-entity-00383",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 5
+        "id": "organization:62d36527c6f4",
+        "type": "organization",
+        "label": "Islamic Azad University, Tehran",
+        "degree": 10
+      },
+      {
+        "id": "organization:b08c3b55c4cb",
+        "type": "organization",
+        "label": "Shiraz University",
+        "degree": 12
+      },
+      {
+        "id": "organization:5caed56b8cd2",
+        "type": "organization",
+        "label": "Kerman University of Medical Sciences",
+        "degree": 9
       },
       {
         "id": "organization:b478b0a3b354",
         "type": "organization",
         "label": "Imperial College London",
         "degree": 6
-      },
-      {
-        "id": "organization:7ee2d0e623d5",
-        "type": "organization",
-        "label": "Ferdowsi University of Mashhad",
-        "degree": 5
-      },
-      {
-        "id": "entity:scie-entity-00718",
-        "type": "entity",
-        "label": "A. Fattahi Ardakani",
-        "entity_id": "scie-entity-00718",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 4
-      },
-      {
-        "id": "capacity:e65f122a85d1",
-        "type": "capacity",
-        "label": "پروفایل فنی",
-        "degree": 60
-      },
-      {
-        "id": "entity:scie-entity-00076",
-        "type": "entity",
-        "label": "Hossein Davari Ardakani",
-        "entity_id": "scie-entity-00076",
-        "record_count": 1,
-        "identity_status": "SINGLE_CANDIDATE",
-        "degree": 7
       }
     ],
     "edges": [
@@ -1407,48 +1401,6 @@
         "evidence": "profile provider candidate 1176"
       },
       {
-        "source": "entity:scie-entity-01192",
-        "target": "organization:65a9a7730fe7",
-        "relation": "AFFILIATED_WITH",
-        "evidence": "canonical entity profile"
-      },
-      {
-        "source": "entity:scie-entity-01192",
-        "target": "source:104147cf83b0",
-        "relation": "EVIDENCED_BY",
-        "evidence": "discovery provenance"
-      },
-      {
-        "source": "entity:scie-entity-01192",
-        "target": "capacity:02a9cb0e3585",
-        "relation": "HAS_CAPACITY_TYPE",
-        "evidence": "candidate 1201"
-      },
-      {
-        "source": "entity:scie-entity-01192",
-        "target": "source:0b6134681dd8",
-        "relation": "EVIDENCED_BY",
-        "evidence": "profile provider candidate 1201"
-      },
-      {
-        "source": "entity:scie-entity-01203",
-        "target": "source:104147cf83b0",
-        "relation": "EVIDENCED_BY",
-        "evidence": "discovery provenance"
-      },
-      {
-        "source": "entity:scie-entity-01203",
-        "target": "capacity:02a9cb0e3585",
-        "relation": "HAS_CAPACITY_TYPE",
-        "evidence": "candidate 1212"
-      },
-      {
-        "source": "entity:scie-entity-01203",
-        "target": "source:0b6134681dd8",
-        "relation": "EVIDENCED_BY",
-        "evidence": "profile provider candidate 1212"
-      },
-      {
         "source": "entity:scie-entity-01206",
         "target": "organization:56d823efe478",
         "relation": "AFFILIATED_WITH",
@@ -1537,6 +1489,48 @@
         "target": "source:0b6134681dd8",
         "relation": "EVIDENCED_BY",
         "evidence": "profile provider candidate 1466"
+      },
+      {
+        "source": "entity:scie-entity-03463",
+        "target": "organization:ebd34d5cd5d3",
+        "relation": "AFFILIATED_WITH",
+        "evidence": "canonical entity profile"
+      },
+      {
+        "source": "entity:scie-entity-03463",
+        "target": "source:104147cf83b0",
+        "relation": "EVIDENCED_BY",
+        "evidence": "discovery provenance"
+      },
+      {
+        "source": "entity:scie-entity-03463",
+        "target": "capacity:02a9cb0e3585",
+        "relation": "HAS_CAPACITY_TYPE",
+        "evidence": "candidate 3476"
+      },
+      {
+        "source": "entity:scie-entity-03463",
+        "target": "source:0b6134681dd8",
+        "relation": "EVIDENCED_BY",
+        "evidence": "profile provider candidate 3476"
+      },
+      {
+        "source": "entity:scie-entity-03464",
+        "target": "source:104147cf83b0",
+        "relation": "EVIDENCED_BY",
+        "evidence": "discovery provenance"
+      },
+      {
+        "source": "entity:scie-entity-03464",
+        "target": "capacity:02a9cb0e3585",
+        "relation": "HAS_CAPACITY_TYPE",
+        "evidence": "candidate 3477"
+      },
+      {
+        "source": "entity:scie-entity-03464",
+        "target": "source:0b6134681dd8",
+        "relation": "EVIDENCED_BY",
+        "evidence": "profile provider candidate 3477"
       }
     ]
   },
@@ -1554,25 +1548,25 @@
       "id": "organization:ebd34d5cd5d3",
       "type": "organization",
       "label": "Shahid Sadoughi University of Medical Sciences and Health Services",
-      "degree": 76
+      "degree": 84
     },
     {
       "id": "source:104147cf83b0",
       "type": "source",
       "label": "OpenAlex Discovery",
-      "degree": 1627
+      "degree": 1644
     },
     {
       "id": "capacity:02a9cb0e3585",
       "type": "capacity",
       "label": "کاندیدای پژوهشی",
-      "degree": 1624
+      "degree": 1641
     },
     {
       "id": "source:0b6134681dd8",
       "type": "source",
       "label": "OpenAlex",
-      "degree": 1650
+      "degree": 1667
     },
     {
       "id": "entity:scie-entity-00002",
@@ -1587,7 +1581,7 @@
       "id": "organization:8f72a52328bd",
       "type": "organization",
       "label": "Islamic Azad University, Yazd",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "entity:scie-entity-00003",
@@ -1875,7 +1869,7 @@
       "id": "organization:56d823efe478",
       "type": "organization",
       "label": "Yazd University",
-      "degree": 56
+      "degree": 57
     },
     {
       "id": "entity:scie-entity-00023",
@@ -2802,7 +2796,7 @@
       "id": "organization:c39ec469a1eb",
       "type": "organization",
       "label": "University of Tehran",
-      "degree": 32
+      "degree": 33
     },
     {
       "id": "entity:scie-entity-00102",
@@ -15420,7 +15414,7 @@
       "id": "organization:86047b872fce",
       "type": "organization",
       "label": "Islamic Azad University of Shiraz",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "entity:scie-entity-01338",
@@ -17118,7 +17112,7 @@
       "id": "organization:69c8f466f6cb",
       "type": "organization",
       "label": "Tabriz University of Medical Sciences",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "entity:scie-entity-01522",
@@ -34603,6 +34597,165 @@
       "record_count": 1,
       "identity_status": "SINGLE_CANDIDATE",
       "degree": 3
+    },
+    {
+      "id": "entity:scie-entity-03452",
+      "type": "entity",
+      "label": "Mohammad Ali Mohiti Ardakan",
+      "entity_id": "scie-entity-03452",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 3
+    },
+    {
+      "id": "entity:scie-entity-03453",
+      "type": "entity",
+      "label": "Fatemeh Pourrajab",
+      "entity_id": "scie-entity-03453",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03454",
+      "type": "entity",
+      "label": "Hengameh Zandi",
+      "entity_id": "scie-entity-03454",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03455",
+      "type": "entity",
+      "label": "K H Dehghani",
+      "entity_id": "scie-entity-03455",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03456",
+      "type": "entity",
+      "label": "Saeid Saeida Ardekani",
+      "entity_id": "scie-entity-03456",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03457",
+      "type": "entity",
+      "label": "Javad Mohiti-Ardekani",
+      "entity_id": "scie-entity-03457",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03458",
+      "type": "entity",
+      "label": "M Afkhami Ardekani",
+      "entity_id": "scie-entity-03458",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03459",
+      "type": "entity",
+      "label": "M R Behjati",
+      "entity_id": "scie-entity-03459",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 3
+    },
+    {
+      "id": "entity:scie-entity-03460",
+      "type": "entity",
+      "label": "Arezoo Afkhami-Ardekani",
+      "entity_id": "scie-entity-03460",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03461",
+      "type": "entity",
+      "label": "Sona Rahimpour",
+      "entity_id": "scie-entity-03461",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03462",
+      "type": "entity",
+      "label": "SA Yasini",
+      "entity_id": "scie-entity-03462",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03463",
+      "type": "entity",
+      "label": "A Shojaaddiny Ardekani",
+      "entity_id": "scie-entity-03463",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03464",
+      "type": "entity",
+      "label": "A Hakimzadeh",
+      "entity_id": "scie-entity-03464",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "organization:dc336a110080",
+      "type": "organization",
+      "label": "Islamic Azad University",
+      "degree": 1
+    },
+    {
+      "id": "entity:scie-entity-03465",
+      "type": "entity",
+      "label": "Zahra Firoozi Ardekani",
+      "entity_id": "scie-entity-03465",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03466",
+      "type": "entity",
+      "label": "H Poursharifi",
+      "entity_id": "scie-entity-03466",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 3
+    },
+    {
+      "id": "entity:scie-entity-03467",
+      "type": "entity",
+      "label": "Mahdi Mehdi Afkhami A",
+      "entity_id": "scie-entity-03467",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
+    },
+    {
+      "id": "entity:scie-entity-03468",
+      "type": "entity",
+      "label": "F Ezzadini ardekani",
+      "entity_id": "scie-entity-03468",
+      "record_count": 1,
+      "identity_status": "SINGLE_CANDIDATE",
+      "degree": 4
     }
   ],
   "edges": [
@@ -101025,6 +101178,396 @@
       "target": "capacity:d3c25ff0751a",
       "relation": "HAS_CAPACITY_TYPE",
       "evidence": "candidate 3464"
+    },
+    {
+      "source": "entity:scie-entity-03452",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03452",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3465"
+    },
+    {
+      "source": "entity:scie-entity-03452",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3465"
+    },
+    {
+      "source": "entity:scie-entity-03453",
+      "target": "organization:ebd34d5cd5d3",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03453",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03453",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3466"
+    },
+    {
+      "source": "entity:scie-entity-03453",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3466"
+    },
+    {
+      "source": "entity:scie-entity-03454",
+      "target": "organization:ebd34d5cd5d3",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03454",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03454",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3467"
+    },
+    {
+      "source": "entity:scie-entity-03454",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3467"
+    },
+    {
+      "source": "entity:scie-entity-03455",
+      "target": "organization:ebd34d5cd5d3",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03455",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03455",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3468"
+    },
+    {
+      "source": "entity:scie-entity-03455",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3468"
+    },
+    {
+      "source": "entity:scie-entity-03456",
+      "target": "organization:56d823efe478",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03456",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03456",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3469"
+    },
+    {
+      "source": "entity:scie-entity-03456",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3469"
+    },
+    {
+      "source": "entity:scie-entity-03457",
+      "target": "organization:ebd34d5cd5d3",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03457",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03457",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3470"
+    },
+    {
+      "source": "entity:scie-entity-03457",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3470"
+    },
+    {
+      "source": "entity:scie-entity-03458",
+      "target": "organization:ebd34d5cd5d3",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03458",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03458",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3471"
+    },
+    {
+      "source": "entity:scie-entity-03458",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3471"
+    },
+    {
+      "source": "entity:scie-entity-03459",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03459",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3472"
+    },
+    {
+      "source": "entity:scie-entity-03459",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3472"
+    },
+    {
+      "source": "entity:scie-entity-03460",
+      "target": "organization:ebd34d5cd5d3",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03460",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03460",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3473"
+    },
+    {
+      "source": "entity:scie-entity-03460",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3473"
+    },
+    {
+      "source": "entity:scie-entity-03461",
+      "target": "organization:69c8f466f6cb",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03461",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03461",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3474"
+    },
+    {
+      "source": "entity:scie-entity-03461",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3474"
+    },
+    {
+      "source": "entity:scie-entity-03462",
+      "target": "organization:8f72a52328bd",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03462",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03462",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3475"
+    },
+    {
+      "source": "entity:scie-entity-03462",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3475"
+    },
+    {
+      "source": "entity:scie-entity-03463",
+      "target": "organization:ebd34d5cd5d3",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03463",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03463",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3476"
+    },
+    {
+      "source": "entity:scie-entity-03463",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3476"
+    },
+    {
+      "source": "entity:scie-entity-03464",
+      "target": "organization:dc336a110080",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03464",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03464",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3477"
+    },
+    {
+      "source": "entity:scie-entity-03464",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3477"
+    },
+    {
+      "source": "entity:scie-entity-03465",
+      "target": "organization:86047b872fce",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03465",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03465",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3478"
+    },
+    {
+      "source": "entity:scie-entity-03465",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3478"
+    },
+    {
+      "source": "entity:scie-entity-03466",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03466",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3479"
+    },
+    {
+      "source": "entity:scie-entity-03466",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3479"
+    },
+    {
+      "source": "entity:scie-entity-03467",
+      "target": "organization:c39ec469a1eb",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03467",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03467",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3480"
+    },
+    {
+      "source": "entity:scie-entity-03467",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3480"
+    },
+    {
+      "source": "entity:scie-entity-03468",
+      "target": "organization:ebd34d5cd5d3",
+      "relation": "AFFILIATED_WITH",
+      "evidence": "canonical entity profile"
+    },
+    {
+      "source": "entity:scie-entity-03468",
+      "target": "source:104147cf83b0",
+      "relation": "EVIDENCED_BY",
+      "evidence": "discovery provenance"
+    },
+    {
+      "source": "entity:scie-entity-03468",
+      "target": "capacity:02a9cb0e3585",
+      "relation": "HAS_CAPACITY_TYPE",
+      "evidence": "candidate 3481"
+    },
+    {
+      "source": "entity:scie-entity-03468",
+      "target": "source:0b6134681dd8",
+      "relation": "EVIDENCED_BY",
+      "evidence": "profile provider candidate 3481"
     }
   ],
   "notice": "Derived evidence graph. Edges express observed structured evidence, not social ties unless explicitly stated."

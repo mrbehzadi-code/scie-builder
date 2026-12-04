@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-04",
   "metrics": {
-    "candidate_records": 3465,
-    "canonical_entities": 3451,
+    "candidate_records": 3482,
+    "canonical_entities": 3468,
     "records_collapsed": 14,
     "same_person_pairs_applied": 14,
     "multi_record_entities": 14,
@@ -3473,7 +3473,24 @@
     "3461": "scie-entity-03448",
     "3462": "scie-entity-03449",
     "3463": "scie-entity-03450",
-    "3464": "scie-entity-03451"
+    "3464": "scie-entity-03451",
+    "3465": "scie-entity-03452",
+    "3466": "scie-entity-03453",
+    "3467": "scie-entity-03454",
+    "3468": "scie-entity-03455",
+    "3469": "scie-entity-03456",
+    "3470": "scie-entity-03457",
+    "3471": "scie-entity-03458",
+    "3472": "scie-entity-03459",
+    "3473": "scie-entity-03460",
+    "3474": "scie-entity-03461",
+    "3475": "scie-entity-03462",
+    "3476": "scie-entity-03463",
+    "3477": "scie-entity-03464",
+    "3478": "scie-entity-03465",
+    "3479": "scie-entity-03466",
+    "3480": "scie-entity-03467",
+    "3481": "scie-entity-03468"
   },
   "entities": [
     {
@@ -105279,6 +105296,527 @@
       ],
       "identifiers": {
         "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03452",
+      "candidate_indexes": [
+        3465
+      ],
+      "record_count": 1,
+      "primary_name": "Mohammad Ali Mohiti Ardakan",
+      "aliases": [
+        "Mohammad Ali Mohiti Ardakan"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5165853894"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5165853894"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03453",
+      "candidate_indexes": [
+        3466
+      ],
+      "record_count": 1,
+      "primary_name": "Fatemeh Pourrajab",
+      "aliases": [
+        "Fatemeh Pourrajab"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5023911567"
+      ],
+      "organizations": [
+        "Shahid Sadoughi University of Medical Sciences and Health Services"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5023911567"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03454",
+      "candidate_indexes": [
+        3467
+      ],
+      "record_count": 1,
+      "primary_name": "Hengameh Zandi",
+      "aliases": [
+        "Hengameh Zandi"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5004521892"
+      ],
+      "organizations": [
+        "Shahid Sadoughi University of Medical Sciences and Health Services"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5004521892"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03455",
+      "candidate_indexes": [
+        3468
+      ],
+      "record_count": 1,
+      "primary_name": "K H Dehghani",
+      "aliases": [
+        "K H Dehghani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5059189607"
+      ],
+      "organizations": [
+        "Shahid Sadoughi University of Medical Sciences and Health Services"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5059189607"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03456",
+      "candidate_indexes": [
+        3469
+      ],
+      "record_count": 1,
+      "primary_name": "Saeid Saeida Ardekani",
+      "aliases": [
+        "Saeid Saeida Ardekani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5061871395"
+      ],
+      "organizations": [
+        "Yazd University"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5061871395"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03457",
+      "candidate_indexes": [
+        3470
+      ],
+      "record_count": 1,
+      "primary_name": "Javad Mohiti-Ardekani",
+      "aliases": [
+        "Javad Mohiti-Ardekani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5079902893"
+      ],
+      "organizations": [
+        "Shahid Sadoughi University of Medical Sciences and Health Services"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5079902893"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03458",
+      "candidate_indexes": [
+        3471
+      ],
+      "record_count": 1,
+      "primary_name": "M Afkhami Ardekani",
+      "aliases": [
+        "M Afkhami Ardekani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5110315546"
+      ],
+      "organizations": [
+        "Shahid Sadoughi University of Medical Sciences and Health Services"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5110315546"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03459",
+      "candidate_indexes": [
+        3472
+      ],
+      "record_count": 1,
+      "primary_name": "M R Behjati",
+      "aliases": [
+        "M R Behjati"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5104366244"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5104366244"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03460",
+      "candidate_indexes": [
+        3473
+      ],
+      "record_count": 1,
+      "primary_name": "Arezoo Afkhami-Ardekani",
+      "aliases": [
+        "Arezoo Afkhami-Ardekani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5048525002"
+      ],
+      "organizations": [
+        "Shahid Sadoughi University of Medical Sciences and Health Services"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5048525002"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03461",
+      "candidate_indexes": [
+        3474
+      ],
+      "record_count": 1,
+      "primary_name": "Sona Rahimpour",
+      "aliases": [
+        "Sona Rahimpour"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5057524602"
+      ],
+      "organizations": [
+        "Tabriz University of Medical Sciences"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5057524602"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03462",
+      "candidate_indexes": [
+        3475
+      ],
+      "record_count": 1,
+      "primary_name": "SA Yasini",
+      "aliases": [
+        "SA Yasini"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5024907794"
+      ],
+      "organizations": [
+        "Islamic Azad University, Yazd"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5024907794"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03463",
+      "candidate_indexes": [
+        3476
+      ],
+      "record_count": 1,
+      "primary_name": "A Shojaaddiny Ardekani",
+      "aliases": [
+        "A Shojaaddiny Ardekani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5057973481"
+      ],
+      "organizations": [
+        "Shahid Sadoughi University of Medical Sciences and Health Services"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5057973481"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03464",
+      "candidate_indexes": [
+        3477
+      ],
+      "record_count": 1,
+      "primary_name": "A Hakimzadeh",
+      "aliases": [
+        "A Hakimzadeh"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5018619198"
+      ],
+      "organizations": [
+        "Islamic Azad University"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5018619198"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03465",
+      "candidate_indexes": [
+        3478
+      ],
+      "record_count": 1,
+      "primary_name": "Zahra Firoozi Ardekani",
+      "aliases": [
+        "Zahra Firoozi Ardekani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5082474618"
+      ],
+      "organizations": [
+        "Islamic Azad University of Shiraz"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5082474618"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03466",
+      "candidate_indexes": [
+        3479
+      ],
+      "record_count": 1,
+      "primary_name": "H Poursharifi",
+      "aliases": [
+        "H Poursharifi"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5087940126"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5087940126"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03467",
+      "candidate_indexes": [
+        3480
+      ],
+      "record_count": 1,
+      "primary_name": "Mahdi Mehdi Afkhami A",
+      "aliases": [
+        "Mahdi Mehdi Afkhami A"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5028465001"
+      ],
+      "organizations": [
+        "University of Tehran"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5028465001"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03468",
+      "candidate_indexes": [
+        3481
+      ],
+      "record_count": 1,
+      "primary_name": "F Ezzadini ardekani",
+      "aliases": [
+        "F Ezzadini ardekani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5084925549"
+      ],
+      "organizations": [
+        "Shahid Sadoughi University of Medical Sciences and Health Services"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5084925549"
+        ],
         "github_usernames": [],
         "orcids": []
       },

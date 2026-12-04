@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-02",
-  "candidate_count": 3465,
+  "generated_at": "2026-12-04",
+  "candidate_count": 3482,
   "metrics": {
-    "unique_name_keys": 3369,
+    "unique_name_keys": 3386,
     "possible_duplicate_groups": 91,
     "variant_duplicate_groups": 21,
     "stable_identifier_duplicate_groups": 14,
     "quality_strong": 5,
-    "quality_medium": 3373,
+    "quality_medium": 3390,
     "quality_weak": 87,
-    "shared_organization_groups": 101,
+    "shared_organization_groups": 102,
     "shared_location_groups": 7,
-    "evidence_items": 8107,
-    "organizations_detected": 235,
+    "evidence_items": 8158,
+    "organizations_detected": 236,
     "locations_detected": 11
   },
   "sources": {
-    "OpenAlex Discovery": 1639,
+    "OpenAlex Discovery": 1656,
     "کانال‌ها و گروه‌های عمومی تلگرام": 1628,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
@@ -25,7 +25,7 @@
     "Lead-guided OpenAlex Discovery": 23
   },
   "capacity_types": {
-    "کاندیدای پژوهشی": 1636,
+    "کاندیدای پژوهشی": 1653,
     "ورزش / والیبال": 8,
     "سایر": 86,
     "فنی / دانش‌بنیان": 1,
@@ -61,8 +61,8 @@
     "کاندیدای معرفی‌شده به اطلس": 1
   },
   "evidence_types": {
-    "OpenAlex author search": 1636,
-    "query: ardakan": 61,
+    "OpenAlex author search": 1653,
+    "query: ardakan": 62,
     "query: ardakani": 1095,
     "Public sports report": 10,
     "Ardakan tag in competition roster": 10,
@@ -81,7 +81,7 @@
     "Birthplace: Ardakan": 2,
     "ResearchGate profile": 6,
     "Profile name and academic record": 1,
-    "query: اردکانی": 453,
+    "query: اردکانی": 469,
     "query: اردکان": 27,
     "Current institution: Ardakan University": 3,
     "location: Ardakan": 5,
@@ -127,7 +127,7 @@
     "query: محمود فرزان": 1,
     "public Telegram preview": 1617,
     "Ardakan keyword in same public post": 594,
-    "public author profile": 1347,
+    "public author profile": 1364,
     "lead: دشتی اردکانی": 1,
     "query: دشتی اردکانی": 1,
     "professional name in an Ardakan-focused public channel": 1023
@@ -55647,6 +55647,275 @@
         "location",
         "named_source"
       ]
+    },
+    {
+      "candidate_index": 3465,
+      "score": 50,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3466,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3467,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3468,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3469,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3470,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3471,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3472,
+      "score": 50,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3473,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3474,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3475,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3476,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3477,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3478,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3479,
+      "score": 50,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3480,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3481,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
     }
   ],
   "organization_links": [
@@ -55728,9 +55997,17 @@
         3300,
         3303,
         3310,
-        3399
+        3399,
+        3466,
+        3467,
+        3468,
+        3470,
+        3471,
+        3473,
+        3476,
+        3481
       ],
-      "count": 76
+      "count": 84
     },
     {
       "organization": "islamic azad university yazd",
@@ -55752,9 +56029,10 @@
         1510,
         1532,
         1541,
-        3283
+        3283,
+        3475
       ],
-      "count": 18
+      "count": 19
     },
     {
       "organization": "university of maryland college park",
@@ -55918,9 +56196,10 @@
         1431,
         1459,
         1531,
-        3306
+        3306,
+        3469
       ],
-      "count": 56
+      "count": 57
     },
     {
       "organization": "iowa state university",
@@ -56208,9 +56487,10 @@
         1486,
         3210,
         3308,
-        3319
+        3319,
+        3480
       ],
-      "count": 31
+      "count": 32
     },
     {
       "organization": "shahid beheshti university of medical sciences",
@@ -56931,12 +57211,21 @@
       "count": 2
     },
     {
+      "organization": "islamic azad university of shiraz",
+      "candidate_indexes": [
+        1346,
+        3478
+      ],
+      "count": 2
+    },
+    {
       "organization": "tabriz university of medical sciences",
       "candidate_indexes": [
         1530,
-        1533
+        1533,
+        3474
       ],
-      "count": 2
+      "count": 3
     }
   ],
   "location_links": [
