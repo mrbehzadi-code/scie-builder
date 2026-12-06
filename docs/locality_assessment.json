@@ -2,7 +2,7 @@
   "schema": "scie-locality-assessment-v1",
   "counts": {
     "insufficient": 3129,
-    "possible": 337,
+    "possible": 340,
     "probable": 14,
     "confirmed_by_human": 1,
     "confirmed": 1
@@ -52841,6 +52841,57 @@
       "score": 10,
       "status": "insufficient",
       "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3482,
+      "name": "علی زارع‌هروکی",
+      "score": 35,
+      "status": "possible",
+      "reasons": [
+        {
+          "signal": "شهرستان اردکان",
+          "weight": 25
+        },
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3483,
+      "name": "محمد زارع‌زاده",
+      "score": 35,
+      "status": "possible",
+      "reasons": [
+        {
+          "signal": "شهرستان اردکان",
+          "weight": 25
+        },
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3484,
+      "name": "محمدحسین صدرالدینی به‌عنوان رئیس",
+      "score": 35,
+      "status": "possible",
+      "reasons": [
+        {
+          "signal": "شهرستان اردکان",
+          "weight": 25
+        },
         {
           "signal": "حداقل سه میدان مستقل",
           "weight": 10
