@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T09:29:47Z",
+  "generated_at": "2026-12-07T10:30:13Z",
   "target": 5000,
-  "pool_size": 3485,
-  "new_records": 3,
+  "pool_size": 3488,
+  "new_records": 1,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
     "Lead-guided OpenAlex Discovery": 23,
-    "OpenAlex Discovery": 1656,
+    "OpenAlex Discovery": 1658,
     "دانشگاه‌های داخلی و خارجی": 1,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1631
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1632
   },
   "telegram": [
     {
@@ -34,7 +34,7 @@
     {
       "url": "https://t.me/s/ardakaneemrooz_ir",
       "pages": 240,
-      "records": 419,
+      "records": 418,
       "status": "ok"
     },
     {
@@ -462,7 +462,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4278",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -487,7 +487,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4302",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -512,7 +512,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4316",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -552,7 +552,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4347",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -597,7 +597,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4383",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -722,7 +722,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4494",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -762,7 +762,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4512",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -797,7 +797,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4529",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -842,7 +842,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4553",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -857,7 +857,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4562",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -927,7 +927,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4595",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -1067,7 +1067,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4711",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -1112,7 +1112,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4736",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",

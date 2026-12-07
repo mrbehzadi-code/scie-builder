@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3485,
-    "academic_candidates": 1679,
-    "regional_evidence": 611,
+    "people": 3488,
+    "academic_candidates": 1681,
+    "regional_evidence": 612,
     "sources": {
       "GitHub Discovery": 65,
       "Lead-guided OpenAlex Discovery": 23,
-      "OpenAlex Discovery": 1656,
+      "OpenAlex Discovery": 1658,
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1631
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1632
     },
-    "public_source_records": 3102,
-    "social_public_records": 1620
+    "public_source_records": 3107,
+    "social_public_records": 1621
   },
   "people": [
     {
@@ -77408,6 +77408,57 @@
       "verification": "needs_review",
       "confidence": "medium",
       "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "Saeed Rahemi Ardekani",
+      "type": "کاندیدای پژوهشی",
+      "source": "OpenAlex Discovery",
+      "detail": "16 اثر علمی · University of Tehran",
+      "location": "—",
+      "evidence": [
+        "OpenAlex author search",
+        "query: ardakani",
+        "public author profile"
+      ],
+      "url": "https://openalex.org/A5059817764",
+      "verification": "needs_review",
+      "confidence": "low",
+      "locality_claim": "surname_or_profile_signal_not_confirmed",
+      "public_evidence_score": 35
+    },
+    {
+      "name": "احمد واحدیان اردکانی",
+      "type": "کاندیدای پژوهشی",
+      "source": "OpenAlex Discovery",
+      "detail": "1 اثر علمی",
+      "location": "—",
+      "evidence": [
+        "OpenAlex author search",
+        "query: اردکانی",
+        "public author profile"
+      ],
+      "url": "https://openalex.org/A5166523122",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "locality_claim": "surname_or_profile_signal_not_confirmed",
+      "public_evidence_score": 35
+    },
+    {
+      "name": "طلایی ضمن گلایه از",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "انتقاد شدید امام جمعه عقدا از لغو جشنواره انار عقدا حجت‌الاسلام طلایی ضمن گلایه از مسئولان مربوطه جشنواره که علت لغو برنامه را کمبود مالی مطرح کردند، برگزاری زودتر جلسات هماهنگی برای این رویداد بزرگ را یکی از راهکارها دانست. همچنین بخشی از گلایه شدید و انتقاد را مرتبط با شهرستان دانست و اظهار داشت که کاش به جای هزینه‌های میلیاردی برای برخی برنامه‌های مقطعی که امام جمعه شهرستان رضایت به این‌گونه هزینه‌کردها از بودجه‌ه",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
       "locality_claim": "candidate_not_confirmed",
       "access_scope": "public_post"
     }
