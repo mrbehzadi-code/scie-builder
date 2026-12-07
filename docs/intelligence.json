@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-06",
-  "candidate_count": 3485,
+  "generated_at": "2026-12-07",
+  "candidate_count": 3488,
   "metrics": {
-    "unique_name_keys": 3389,
+    "unique_name_keys": 3392,
     "possible_duplicate_groups": 91,
     "variant_duplicate_groups": 21,
     "stable_identifier_duplicate_groups": 14,
     "quality_strong": 5,
-    "quality_medium": 3393,
+    "quality_medium": 3396,
     "quality_weak": 87,
     "shared_organization_groups": 102,
     "shared_location_groups": 7,
-    "evidence_items": 8164,
+    "evidence_items": 8172,
     "organizations_detected": 236,
     "locations_detected": 11
   },
   "sources": {
-    "OpenAlex Discovery": 1656,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1631,
+    "OpenAlex Discovery": 1658,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1632,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub Discovery": 65,
@@ -25,7 +25,7 @@
     "Lead-guided OpenAlex Discovery": 23
   },
   "capacity_types": {
-    "کاندیدای پژوهشی": 1653,
+    "کاندیدای پژوهشی": 1655,
     "ورزش / والیبال": 8,
     "سایر": 86,
     "فنی / دانش‌بنیان": 1,
@@ -54,16 +54,16 @@
     "کاندیدای کشف از سرنخ": 22,
     "پزشکی و سلامت": 780,
     "مدیریت و جامعه": 126,
-    "فرهنگ و هنر": 22,
+    "فرهنگ و هنر": 23,
     "فنی و مهندسی": 111,
     "ظرفیت اجتماعی": 208,
     "دانش و دانشگاه": 373,
     "کاندیدای معرفی‌شده به اطلس": 1
   },
   "evidence_types": {
-    "OpenAlex author search": 1653,
+    "OpenAlex author search": 1655,
     "query: ardakan": 62,
-    "query: ardakani": 1095,
+    "query: ardakani": 1096,
     "Public sports report": 10,
     "Ardakan tag in competition roster": 10,
     "Public LinkedIn profile": 2,
@@ -81,7 +81,7 @@
     "Birthplace: Ardakan": 2,
     "ResearchGate profile": 6,
     "Profile name and academic record": 1,
-    "query: اردکانی": 469,
+    "query: اردکانی": 470,
     "query: اردکان": 27,
     "Current institution: Ardakan University": 3,
     "location: Ardakan": 5,
@@ -125,12 +125,12 @@
     "query: بهزادی مقدم": 5,
     "lead: محمود فرزان": 1,
     "query: محمود فرزان": 1,
-    "public Telegram preview": 1620,
+    "public Telegram preview": 1621,
     "Ardakan keyword in same public post": 597,
-    "public author profile": 1364,
+    "public author profile": 1366,
     "lead: دشتی اردکانی": 1,
     "query: دشتی اردکانی": 1,
-    "professional name in an Ardakan-focused public channel": 1023
+    "professional name in an Ardakan-focused public channel": 1024
   },
   "possible_duplicates": [
     {
@@ -55964,6 +55964,53 @@
         "location",
         "named_source"
       ]
+    },
+    {
+      "candidate_index": 3485,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3486,
+      "score": 50,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3487,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
     }
   ],
   "organization_links": [
@@ -56536,9 +56583,10 @@
         3210,
         3308,
         3319,
-        3480
+        3480,
+        3485
       ],
-      "count": 32
+      "count": 33
     },
     {
       "organization": "shahid beheshti university of medical sciences",
@@ -59053,9 +59101,10 @@
         3464,
         3482,
         3483,
-        3484
+        3484,
+        3487
       ],
-      "count": 1620
+      "count": 1621
     }
   ],
   "notice": "Signals are analytical candidates, not verified identities or relationships."

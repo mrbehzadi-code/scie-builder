@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06",
-  "candidate_count": 3485,
+  "generated_at": "2026-12-07",
+  "candidate_count": 3488,
   "metrics": {
-    "openalex_skipped": 1672,
-    "unsupported_or_missing_id": 1741,
+    "openalex_skipped": 1674,
+    "unsupported_or_missing_id": 1742,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3413
+    "skipped_total": 3416
   },
   "failures": {},
   "profiles": [
@@ -30466,6 +30466,33 @@
     {
       "candidate_index": 3484,
       "name": "محمدحسین صدرالدینی به‌عنوان رئیس",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3485,
+      "name": "Saeed Rahemi Ardekani",
+      "provider": "OpenAlex",
+      "status": "skipped",
+      "data": {
+        "provider": "OpenAlex",
+        "skipped": "OPENALEX_API_KEY not configured and no cached academic record"
+      }
+    },
+    {
+      "candidate_index": 3486,
+      "name": "احمد واحدیان اردکانی",
+      "provider": "OpenAlex",
+      "status": "skipped",
+      "data": {
+        "provider": "OpenAlex",
+        "skipped": "OPENALEX_API_KEY not configured and no cached academic record"
+      }
+    },
+    {
+      "candidate_index": 3487,
+      "name": "طلایی ضمن گلایه از",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}
