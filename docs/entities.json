@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "metrics": {
-    "candidate_records": 3488,
-    "canonical_entities": 3474,
+    "candidate_records": 3491,
+    "canonical_entities": 3477,
     "records_collapsed": 14,
     "same_person_pairs_applied": 14,
     "multi_record_entities": 14,
@@ -3496,7 +3496,10 @@
     "3484": "scie-entity-03471",
     "3485": "scie-entity-03472",
     "3486": "scie-entity-03473",
-    "3487": "scie-entity-03474"
+    "3487": "scie-entity-03474",
+    "3488": "scie-entity-03475",
+    "3489": "scie-entity-03476",
+    "3490": "scie-entity-03477"
   },
   "entities": [
     {
@@ -105986,6 +105989,93 @@
       "primary_name": "طلایی ضمن گلایه از",
       "aliases": [
         "طلایی ضمن گلایه از"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03475",
+      "candidate_indexes": [
+        3488
+      ],
+      "record_count": 1,
+      "primary_name": "روح‌الله ایزدخواه",
+      "aliases": [
+        "روح‌الله ایزدخواه"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03476",
+      "candidate_indexes": [
+        3489
+      ],
+      "record_count": 1,
+      "primary_name": "همتی تلفنی پیگیر اوضاع",
+      "aliases": [
+        "همتی تلفنی پیگیر اوضاع"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03477",
+      "candidate_indexes": [
+        3490
+      ],
+      "record_count": 1,
+      "primary_name": "پزشکیان با همکاری",
+      "aliases": [
+        "پزشکیان با همکاری"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
