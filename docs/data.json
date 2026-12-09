@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3488,
+    "people": 3491,
     "academic_candidates": 1681,
     "regional_evidence": 612,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1632
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1635
     },
     "public_source_records": 3108,
-    "social_public_records": 1621
+    "social_public_records": 1624
   },
   "people": [
     {
@@ -77450,6 +77450,57 @@
       "type": "فرهنگ و هنر",
       "source": "کانال‌ها و گروه‌های عمومی تلگرام",
       "detail": "انتقاد شدید امام جمعه عقدا از لغو جشنواره انار عقدا حجت‌الاسلام طلایی ضمن گلایه از مسئولان مربوطه جشنواره که علت لغو برنامه را کمبود مالی مطرح کردند، برگزاری زودتر جلسات هماهنگی برای این رویداد بزرگ را یکی از راهکارها دانست. همچنین بخشی از گلایه شدید و انتقاد را مرتبط با شهرستان دانست و اظهار داشت که کاش به جای هزینه‌های میلیاردی برای برخی برنامه‌های مقطعی که امام جمعه شهرستان رضایت به این‌گونه هزینه‌کردها از بودجه‌ه",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "روح‌الله ایزدخواه",
+      "type": "پزشکی و سلامت",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "تخلفات اخیر کروز ثابت کرد که این مجموعه دیگر صلاحیت مدیریت ایران‌خودرو را ندارد/ کشاوز تاکنون به هیچکدام از تعهدات خودش عمل نکرده و نه تولید و کیفیت افزایش پیدا کرده و نه قیمت کاهش پیدا کرده، امروز موعد پس گرفتن ایران‌خودرو از کروز است دکتر روح‌الله ایزدخواه، عضو کمیسیون اقتصادی مجلس: 🔹 کروز در یکسال اخیر چند نوبت قیمت محصولات ایران‌خودرو را افزایش داده است. @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "همتی تلفنی پیگیر اوضاع",
+      "type": "فنی و مهندسی",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "⭕️ #بازخوانی | پشت پرده کارسازی همتی برای تصاحب ایران خودرو توسط کروز چه بود و چه منفعتی به وی رسید؟ بهنام صمدی خبرنگار نزدیک به همتی پس از خصوصی سازی ایران خودرو نوشت: 🔹 \" برگزاری مجمع ایران خودرو یه حامی پشت پرده هم داشت: عبدالناصر همتی! از همون اول صبح، آقای همتی تلفنی پیگیر اوضاع مجمع بود و با تماس‌هایی که با نمایندگان بانک‌ها داشت، تاکید کرد که مجمع حتما باید برگزار بشه. و در نهایت، با پافشاری همین نماینده‌ها و ",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "پزشکیان با همکاری",
+      "type": "پزشکی و سلامت",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "مردم فریب نمی‌خورند. با شلوغ بازی پیرامون گواهینامه موتور بانوان، نمیتوانید آتشی که به سفره مردم زدید را خاموش کنید. اصل مسأله این است که دولت آقای پزشکیان با همکاری و همراهی نزدیک و شدید آقای قالیباف، تورم سفره مردم را در روند نزولی و ۲۴.۴٪ تحویل گرفتند، «قبل از جنگ» به ۱۰۵٪ و امروز به ۱۱۴.۱٪ رساندند. و ایضا تورم تولیدکننده صنعتی را از ۲۰٪ به ۱۸۶٪ رساندند. با سو استفاده از بانوان این سرزمین، این ناکارآمدی را نمی‌شود",
       "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
       "evidence": [
         "public Telegram preview",

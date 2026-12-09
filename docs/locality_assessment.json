@@ -1,7 +1,7 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3132,
+    "insufficient": 3135,
     "possible": 340,
     "probable": 14,
     "confirmed_by_human": 1,
@@ -52932,6 +52932,45 @@
     {
       "candidate_index": 3487,
       "name": "طلایی ضمن گلایه از",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3488,
+      "name": "روح‌الله ایزدخواه",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3489,
+      "name": "همتی تلفنی پیگیر اوضاع",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3490,
+      "name": "پزشکیان با همکاری",
       "score": 10,
       "status": "insufficient",
       "reasons": [
