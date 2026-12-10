@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "metrics": {
-    "candidate_records": 3491,
-    "canonical_entities": 3477,
+    "candidate_records": 3505,
+    "canonical_entities": 3491,
     "records_collapsed": 14,
     "same_person_pairs_applied": 14,
     "multi_record_entities": 14,
@@ -3499,7 +3499,21 @@
     "3487": "scie-entity-03474",
     "3488": "scie-entity-03475",
     "3489": "scie-entity-03476",
-    "3490": "scie-entity-03477"
+    "3490": "scie-entity-03477",
+    "3491": "scie-entity-03478",
+    "3492": "scie-entity-03479",
+    "3493": "scie-entity-03480",
+    "3494": "scie-entity-03481",
+    "3495": "scie-entity-03482",
+    "3496": "scie-entity-03483",
+    "3497": "scie-entity-03484",
+    "3498": "scie-entity-03485",
+    "3499": "scie-entity-03486",
+    "3500": "scie-entity-03487",
+    "3501": "scie-entity-03488",
+    "3502": "scie-entity-03489",
+    "3503": "scie-entity-03490",
+    "3504": "scie-entity-03491"
   },
   "entities": [
     {
@@ -106076,6 +106090,414 @@
       "primary_name": "پزشکیان با همکاری",
       "aliases": [
         "پزشکیان با همکاری"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03478",
+      "candidate_indexes": [
+        3491
+      ],
+      "record_count": 1,
+      "primary_name": "ghasem fattahi ardakan",
+      "aliases": [
+        "ghasem fattahi ardakan"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167629605"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167629605"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03479",
+      "candidate_indexes": [
+        3492
+      ],
+      "record_count": 1,
+      "primary_name": "واد قانعی اردکان",
+      "aliases": [
+        "واد قانعی اردکان"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167851139"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167851139"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03480",
+      "candidate_indexes": [
+        3493
+      ],
+      "record_count": 1,
+      "primary_name": "مصطفی پور دهقان اردکان",
+      "aliases": [
+        "مصطفی پور دهقان اردکان"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167854157"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167854157"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03481",
+      "candidate_indexes": [
+        3494
+      ],
+      "record_count": 1,
+      "primary_name": "Sargis Karavardanyan",
+      "aliases": [
+        "Sargis Karavardanyan"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5081127686"
+      ],
+      "organizations": [
+        "University of California, Irvine"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5081127686"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03482",
+      "candidate_indexes": [
+        3495
+      ],
+      "record_count": 1,
+      "primary_name": "فاطمه بهتی اردکانی",
+      "aliases": [
+        "فاطمه بهتی اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167661220"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167661220"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03483",
+      "candidate_indexes": [
+        3496
+      ],
+      "record_count": 1,
+      "primary_name": "پورچیستا گشتاسبی اردکانی",
+      "aliases": [
+        "پورچیستا گشتاسبی اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167771569"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167771569"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03484",
+      "candidate_indexes": [
+        3497
+      ],
+      "record_count": 1,
+      "primary_name": "حبیب ادبی اردکانی",
+      "aliases": [
+        "حبیب ادبی اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167710542"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167710542"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03485",
+      "candidate_indexes": [
+        3498
+      ],
+      "record_count": 1,
+      "primary_name": "زهرا سخایی اردکانی",
+      "aliases": [
+        "زهرا سخایی اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167638392"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167638392"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03486",
+      "candidate_indexes": [
+        3499
+      ],
+      "record_count": 1,
+      "primary_name": "محمدعفر نامدار اردکانی",
+      "aliases": [
+        "محمدعفر نامدار اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167908533"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167908533"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03487",
+      "candidate_indexes": [
+        3500
+      ],
+      "record_count": 1,
+      "primary_name": "متبی فتاحی اردکانی",
+      "aliases": [
+        "متبی فتاحی اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167621199"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167621199"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03488",
+      "candidate_indexes": [
+        3501
+      ],
+      "record_count": 1,
+      "primary_name": "علی ناظمی اردکانی",
+      "aliases": [
+        "علی ناظمی اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167747563"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167747563"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03489",
+      "candidate_indexes": [
+        3502
+      ],
+      "record_count": 1,
+      "primary_name": "حلیمه اردکانی",
+      "aliases": [
+        "حلیمه اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167907485"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167907485"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03490",
+      "candidate_indexes": [
+        3503
+      ],
+      "record_count": 1,
+      "primary_name": "المیرا اردکانی",
+      "aliases": [
+        "المیرا اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167858868"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167858868"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03491",
+      "candidate_indexes": [
+        3504
+      ],
+      "record_count": 1,
+      "primary_name": "مسعود عالی",
+      "aliases": [
+        "مسعود عالی"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
