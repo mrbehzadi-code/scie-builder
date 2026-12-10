@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T13:32:01Z",
+  "generated_at": "2026-12-10T15:57:41Z",
   "target": 5000,
-  "pool_size": 3491,
-  "new_records": 3,
+  "pool_size": 3505,
+  "new_records": 1,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
     "Lead-guided OpenAlex Discovery": 23,
-    "OpenAlex Discovery": 1658,
+    "OpenAlex Discovery": 1671,
     "دانشگاه‌های داخلی و خارجی": 1,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1635
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1636
   },
   "telegram": [
     {
@@ -32,15 +32,9 @@
       "status": "ok"
     },
     {
-      "url": "https://t.me/s/Pourdehghan_ir",
-      "pages": 92,
-      "records": 68,
-      "status": "ok"
-    },
-    {
       "url": "https://t.me/s/ardakaneemrooz_ir",
       "pages": 240,
-      "records": 406,
+      "records": 395,
       "status": "ok"
     },
     {
@@ -48,11 +42,17 @@
       "pages": 233,
       "records": 350,
       "status": "ok"
+    },
+    {
+      "url": "https://t.me/s/Pourdehghan_ir",
+      "pages": 229,
+      "records": 196,
+      "status": "ok"
     }
   ],
   "outbound_public_profiles": {
-    "instagram": 25,
-    "eitaa": 238
+    "instagram": 31,
+    "eitaa": 240
   },
   "platform_results": {
     "eitaa": 0,
@@ -136,6 +136,16 @@
     },
     {
       "platform": "instagram",
+      "url": "http://instagram.com/Mostafa_Pourdehghan",
+      "result": "no Ardakan signal in public metadata"
+    },
+    {
+      "platform": "instagram",
+      "url": "http://instagram.com/Pourdehghan_ir",
+      "result": "no Ardakan signal in public metadata"
+    },
+    {
+      "platform": "instagram",
       "url": "http://instagram.com/_u/khamenei_ir",
       "result": "no Ardakan signal in public metadata"
     },
@@ -170,6 +180,11 @@
       "result": "no Ardakan signal in public metadata"
     },
     {
+      "platform": "instagram",
+      "url": "https://Instagram.com/Mostafa_Pourdehghan",
+      "result": "no Ardakan signal in public metadata"
+    },
+    {
       "platform": "eitaa",
       "url": "https://eitaa.com/Ardakan_law",
       "result": "no person name in public metadata"
@@ -183,6 +198,11 @@
       "platform": "eitaa",
       "url": "https://eitaa.com/Lms_Yazd",
       "result": "no Ardakan signal in public metadata"
+    },
+    {
+      "platform": "eitaa",
+      "url": "https://eitaa.com/Pourdehghan_ir",
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -977,7 +997,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4656",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -1186,6 +1206,11 @@
     },
     {
       "platform": "eitaa",
+      "url": "https://eitaa.com/baray_ardakan",
+      "result": "no person name in public metadata"
+    },
+    {
+      "platform": "eitaa",
       "url": "https://eitaa.com/basiratbesabkeshohada",
       "result": "no Ardakan signal in public metadata"
     },
@@ -1316,6 +1341,11 @@
     },
     {
       "platform": "instagram",
+      "url": "https://instagram.com/mostafa_pourdehghan",
+      "result": "no Ardakan signal in public metadata"
+    },
+    {
+      "platform": "instagram",
       "url": "https://instagram.com/p/B3zY3BUlmcu",
       "result": "no Ardakan signal in public metadata"
     },
@@ -1326,12 +1356,22 @@
     },
     {
       "platform": "instagram",
+      "url": "https://instagram.com/pourdehghan_ir",
+      "result": "no Ardakan signal in public metadata"
+    },
+    {
+      "platform": "instagram",
       "url": "https://instagram.com/shohada_yazd",
       "result": "no Ardakan signal in public metadata"
     },
     {
       "platform": "instagram",
       "url": "https://instagram.com/tvuyazd",
+      "result": "no Ardakan signal in public metadata"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/baray_ardakan",
       "result": "no Ardakan signal in public metadata"
     },
     {
