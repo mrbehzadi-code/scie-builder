@@ -1,9 +1,9 @@
 {
-  "input_count": 3505,
-  "group_count": 126,
-  "pair_count": 140,
+  "input_count": 3508,
+  "group_count": 127,
+  "pair_count": 141,
   "decision_counts": {
-    "SAME_PERSON": 14,
+    "SAME_PERSON": 15,
     "LIKELY_SAME_PERSON": 44,
     "UNCERTAIN": 82,
     "LIKELY_DIFFERENT_PERSON": 0
@@ -3940,6 +3940,28 @@
           "result": "exact_match",
           "values": [
             "https://openalex.org/a5003555470"
+          ]
+        }
+      ],
+      "missing_evidence": [],
+      "conflicts": [],
+      "human_review_required": false,
+      "explanation": "The records share the same stable academic identifier."
+    },
+    {
+      "candidate_a": 715,
+      "candidate_b": 3505,
+      "name_a": "Z Pouraghaei Ardakani",
+      "name_b": "Zahra Pouraghaei Ardakani",
+      "decision": "SAME_PERSON",
+      "score": 1.0,
+      "confidence": 1.0,
+      "evidence": [
+        {
+          "type": "stable_identifier",
+          "result": "exact_match",
+          "values": [
+            "https://openalex.org/a5013349458"
           ]
         }
       ],

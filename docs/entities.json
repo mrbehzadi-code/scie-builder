@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "metrics": {
-    "candidate_records": 3505,
-    "canonical_entities": 3491,
-    "records_collapsed": 14,
-    "same_person_pairs_applied": 14,
-    "multi_record_entities": 14,
+    "candidate_records": 3508,
+    "canonical_entities": 3493,
+    "records_collapsed": 15,
+    "same_person_pairs_applied": 15,
+    "multi_record_entities": 15,
     "entities_with_external_data": 70
   },
   "candidate_to_entity": {
@@ -728,6 +728,7 @@
     "713": "scie-entity-00704",
     "714": "scie-entity-00705",
     "715": "scie-entity-00706",
+    "3505": "scie-entity-00706",
     "716": "scie-entity-00707",
     "717": "scie-entity-00708",
     "718": "scie-entity-00709",
@@ -3513,7 +3514,9 @@
     "3501": "scie-entity-03488",
     "3502": "scie-entity-03489",
     "3503": "scie-entity-03490",
-    "3504": "scie-entity-03491"
+    "3504": "scie-entity-03491",
+    "3506": "scie-entity-03492",
+    "3507": "scie-entity-03493"
   },
   "entities": [
     {
@@ -24483,12 +24486,14 @@
     {
       "entity_id": "scie-entity-00706",
       "candidate_indexes": [
-        715
+        715,
+        3505
       ],
-      "record_count": 1,
+      "record_count": 2,
       "primary_name": "Z Pouraghaei Ardakani",
       "aliases": [
-        "Z Pouraghaei Ardakani"
+        "Z Pouraghaei Ardakani",
+        "Zahra Pouraghaei Ardakani"
       ],
       "sources": [
         "OpenAlex Discovery"
@@ -24508,8 +24513,8 @@
         "orcids": []
       },
       "external_enriched_records": 0,
-      "identity_status": "SINGLE_CANDIDATE",
-      "human_review_required": true
+      "identity_status": "SAME_PERSON_STABLE_EVIDENCE",
+      "human_review_required": false
     },
     {
       "entity_id": "scie-entity-00707",
@@ -106498,6 +106503,64 @@
       "primary_name": "مسعود عالی",
       "aliases": [
         "مسعود عالی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03492",
+      "candidate_indexes": [
+        3506
+      ],
+      "record_count": 1,
+      "primary_name": "علی اسدیان اردکانی",
+      "aliases": [
+        "علی اسدیان اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167963435"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167963435"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03493",
+      "candidate_indexes": [
+        3507
+      ],
+      "record_count": 1,
+      "primary_name": "رحیم‌پور ازغدی",
+      "aliases": [
+        "رحیم‌پور ازغدی"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"

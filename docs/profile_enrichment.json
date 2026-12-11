@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-10",
-  "candidate_count": 3505,
+  "generated_at": "2026-12-11",
+  "candidate_count": 3508,
   "metrics": {
-    "with_organization": 834,
-    "with_location": 1747,
-    "with_stable_source_id": 1759,
-    "ardakan_location_signal": 1744,
-    "completeness_high": 834,
-    "completeness_medium": 2585,
+    "with_organization": 835,
+    "with_location": 1748,
+    "with_stable_source_id": 1761,
+    "ardakan_location_signal": 1745,
+    "completeness_high": 835,
+    "completeness_medium": 2587,
     "completeness_low": 86
   },
   "providers": {
-    "OpenAlex": 1694,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1636,
+    "OpenAlex": 1696,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1637,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub": 65,
@@ -141305,6 +141305,128 @@
     {
       "candidate_index": 3504,
       "name": "مسعود عالی",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "source_url": "https://t.me/s/ardakaneemrooz_ir",
+      "identifiers": {
+        "openalex_id": null,
+        "github_username": null
+      },
+      "organization": null,
+      "work_count": null,
+      "location": {
+        "raw": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+        "city": "Ardakan",
+        "province": null,
+        "country": null,
+        "ardakan_signal": true
+      },
+      "verification": "needs_review",
+      "confidence": "low",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "evidence_count": 2,
+      "quality_score": 55,
+      "evidence_strength": "medium",
+      "profile_completeness": 50,
+      "available_fields": [
+        "location",
+        "source_url",
+        "evidence"
+      ],
+      "missing_fields": [
+        "organization",
+        "stable_source_id",
+        "work_count"
+      ]
+    },
+    {
+      "candidate_index": 3505,
+      "name": "Zahra Pouraghaei Ardakani",
+      "provider": "OpenAlex",
+      "source": "OpenAlex Discovery",
+      "source_url": "https://openalex.org/A5013349458",
+      "identifiers": {
+        "openalex_id": "A5013349458",
+        "github_username": null
+      },
+      "organization": "Allameh Tabataba'i University",
+      "work_count": 12,
+      "location": {
+        "raw": null,
+        "city": null,
+        "province": null,
+        "country": null,
+        "ardakan_signal": false
+      },
+      "verification": "needs_review",
+      "confidence": "medium",
+      "evidence": [
+        "OpenAlex author search",
+        "query: ardakani",
+        "public author profile"
+      ],
+      "evidence_count": 3,
+      "quality_score": 65,
+      "evidence_strength": "medium",
+      "profile_completeness": 83,
+      "available_fields": [
+        "organization",
+        "stable_source_id",
+        "source_url",
+        "evidence",
+        "work_count"
+      ],
+      "missing_fields": [
+        "location"
+      ]
+    },
+    {
+      "candidate_index": 3506,
+      "name": "علی اسدیان اردکانی",
+      "provider": "OpenAlex",
+      "source": "OpenAlex Discovery",
+      "source_url": "https://openalex.org/A5167963435",
+      "identifiers": {
+        "openalex_id": "A5167963435",
+        "github_username": null
+      },
+      "organization": null,
+      "work_count": null,
+      "location": {
+        "raw": null,
+        "city": null,
+        "province": null,
+        "country": null,
+        "ardakan_signal": false
+      },
+      "verification": "needs_review",
+      "confidence": "medium",
+      "evidence": [
+        "OpenAlex author search",
+        "query: اردکانی",
+        "public author profile"
+      ],
+      "evidence_count": 3,
+      "quality_score": 50,
+      "evidence_strength": "medium",
+      "profile_completeness": 50,
+      "available_fields": [
+        "stable_source_id",
+        "source_url",
+        "evidence"
+      ],
+      "missing_fields": [
+        "organization",
+        "location",
+        "work_count"
+      ]
+    },
+    {
+      "candidate_index": 3507,
+      "name": "رحیم‌پور ازغدی",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "source": "کانال‌ها و گروه‌های عمومی تلگرام",
       "source_url": "https://t.me/s/ardakaneemrooz_ir",

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10",
-  "candidate_count": 3505,
+  "generated_at": "2026-12-11",
+  "candidate_count": 3508,
   "metrics": {
-    "unique_name_keys": 3409,
+    "unique_name_keys": 3412,
     "possible_duplicate_groups": 91,
     "variant_duplicate_groups": 21,
-    "stable_identifier_duplicate_groups": 14,
+    "stable_identifier_duplicate_groups": 15,
     "quality_strong": 5,
-    "quality_medium": 3413,
+    "quality_medium": 3416,
     "quality_weak": 87,
     "shared_organization_groups": 102,
     "shared_location_groups": 7,
-    "evidence_items": 8219,
+    "evidence_items": 8227,
     "organizations_detected": 236,
     "locations_detected": 11
   },
   "sources": {
-    "OpenAlex Discovery": 1671,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1636,
+    "OpenAlex Discovery": 1673,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1637,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub Discovery": 65,
@@ -25,7 +25,7 @@
     "Lead-guided OpenAlex Discovery": 23
   },
   "capacity_types": {
-    "کاندیدای پژوهشی": 1668,
+    "کاندیدای پژوهشی": 1670,
     "ورزش / والیبال": 8,
     "سایر": 86,
     "فنی / دانش‌بنیان": 1,
@@ -57,13 +57,13 @@
     "فرهنگ و هنر": 23,
     "فنی و مهندسی": 112,
     "ظرفیت اجتماعی": 208,
-    "دانش و دانشگاه": 374,
+    "دانش و دانشگاه": 375,
     "کاندیدای معرفی‌شده به اطلس": 1
   },
   "evidence_types": {
-    "OpenAlex author search": 1668,
+    "OpenAlex author search": 1670,
     "query: ardakan": 63,
-    "query: ardakani": 1096,
+    "query: ardakani": 1097,
     "Public sports report": 10,
     "Ardakan tag in competition roster": 10,
     "Public LinkedIn profile": 2,
@@ -81,7 +81,7 @@
     "Birthplace: Ardakan": 2,
     "ResearchGate profile": 6,
     "Profile name and academic record": 1,
-    "query: اردکانی": 480,
+    "query: اردکانی": 481,
     "query: اردکان": 29,
     "Current institution: Ardakan University": 3,
     "location: Ardakan": 5,
@@ -125,12 +125,12 @@
     "query: بهزادی مقدم": 5,
     "lead: محمود فرزان": 1,
     "query: محمود فرزان": 1,
-    "public Telegram preview": 1625,
+    "public Telegram preview": 1626,
     "Ardakan keyword in same public post": 597,
-    "public author profile": 1379,
+    "public author profile": 1381,
     "lead: دشتی اردکانی": 1,
     "query: دشتی اردکانی": 1,
-    "professional name in an Ardakan-focused public channel": 1028
+    "professional name in an Ardakan-focused public channel": 1029
   },
   "possible_duplicates": [
     {
@@ -1211,6 +1211,16 @@
       "candidate_indexes": [
         700,
         3174
+      ],
+      "count": 2,
+      "review_status": "same_source_profile",
+      "reason": "exact stable provider URL"
+    },
+    {
+      "key": "https://openalex.org/a5013349458",
+      "candidate_indexes": [
+        715,
+        3505
       ],
       "count": 2,
       "review_status": "same_source_profile",
@@ -56271,6 +56281,53 @@
         "location",
         "named_source"
       ]
+    },
+    {
+      "candidate_index": 3505,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3506,
+      "score": 50,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3507,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
     }
   ],
   "organization_links": [
@@ -57193,9 +57250,10 @@
         715,
         934,
         1066,
-        1311
+        1311,
+        3505
       ],
-      "count": 4
+      "count": 5
     },
     {
       "organization": "shariati hospital",
@@ -59367,9 +59425,10 @@
         3488,
         3489,
         3490,
-        3504
+        3504,
+        3507
       ],
-      "count": 1625
+      "count": 1626
     }
   ],
   "notice": "Signals are analytical candidates, not verified identities or relationships."

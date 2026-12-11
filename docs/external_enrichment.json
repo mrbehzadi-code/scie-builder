@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10",
-  "candidate_count": 3505,
+  "generated_at": "2026-12-11",
+  "candidate_count": 3508,
   "metrics": {
-    "openalex_skipped": 1687,
-    "unsupported_or_missing_id": 1746,
+    "openalex_skipped": 1689,
+    "unsupported_or_missing_id": 1747,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3433
+    "skipped_total": 3436
   },
   "failures": {},
   "profiles": [
@@ -30651,6 +30651,33 @@
     {
       "candidate_index": 3504,
       "name": "مسعود عالی",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3505,
+      "name": "Zahra Pouraghaei Ardakani",
+      "provider": "OpenAlex",
+      "status": "skipped",
+      "data": {
+        "provider": "OpenAlex",
+        "skipped": "OPENALEX_API_KEY not configured and no cached academic record"
+      }
+    },
+    {
+      "candidate_index": 3506,
+      "name": "علی اسدیان اردکانی",
+      "provider": "OpenAlex",
+      "status": "skipped",
+      "data": {
+        "provider": "OpenAlex",
+        "skipped": "OPENALEX_API_KEY not configured and no cached academic record"
+      }
+    },
+    {
+      "candidate_index": 3507,
+      "name": "رحیم‌پور ازغدی",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}
