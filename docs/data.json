@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3505,
-    "academic_candidates": 1694,
-    "regional_evidence": 624,
+    "people": 3508,
+    "academic_candidates": 1696,
+    "regional_evidence": 625,
     "sources": {
       "GitHub Discovery": 65,
       "Lead-guided OpenAlex Discovery": 23,
-      "OpenAlex Discovery": 1671,
+      "OpenAlex Discovery": 1673,
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1636
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1637
     },
-    "public_source_records": 3124,
-    "social_public_records": 1625
+    "public_source_records": 3127,
+    "social_public_records": 1626
   },
   "people": [
     {
@@ -77739,6 +77739,57 @@
       "type": "دانش و دانشگاه",
       "source": "کانال‌ها و گروه‌های عمومی تلگرام",
       "detail": "🎥 مهمترین عمل ماه رجب به بیان استاد مسعود عالی @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "Zahra Pouraghaei Ardakani",
+      "type": "کاندیدای پژوهشی",
+      "source": "OpenAlex Discovery",
+      "detail": "12 اثر علمی · Allameh Tabataba'i University",
+      "location": "—",
+      "evidence": [
+        "OpenAlex author search",
+        "query: ardakani",
+        "public author profile"
+      ],
+      "url": "https://openalex.org/A5013349458",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "locality_claim": "surname_or_profile_signal_not_confirmed",
+      "public_evidence_score": 55
+    },
+    {
+      "name": "علی اسدیان اردکانی",
+      "type": "کاندیدای پژوهشی",
+      "source": "OpenAlex Discovery",
+      "detail": "1 اثر علمی",
+      "location": "—",
+      "evidence": [
+        "OpenAlex author search",
+        "query: اردکانی",
+        "public author profile"
+      ],
+      "url": "https://openalex.org/A5167963435",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "locality_claim": "surname_or_profile_signal_not_confirmed",
+      "public_evidence_score": 35
+    },
+    {
+      "name": "رحیم‌پور ازغدی",
+      "type": "دانش و دانشگاه",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🎥 حال و هوای رهبر شهید ساعاتی پیش از شهادت 🎙️ به روایت استاد رحیم‌پور ازغدی @ardakaneemrooz_ir",
       "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
       "evidence": [
         "public Telegram preview",
