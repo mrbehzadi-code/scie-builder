@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11",
-  "candidate_count": 3508,
+  "generated_at": "2026-12-12",
+  "candidate_count": 3512,
   "metrics": {
     "openalex_skipped": 1689,
-    "unsupported_or_missing_id": 1747,
+    "unsupported_or_missing_id": 1751,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3436
+    "skipped_total": 3440
   },
   "failures": {},
   "profiles": [
@@ -30678,6 +30678,34 @@
     {
       "candidate_index": 3507,
       "name": "رحیم‌پور ازغدی",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3508,
+      "name": "امیدی‌پور معاون امور شهرداری‌های",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3509,
+      "name": "فرنگیس پایدار",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3510,
+      "name": "پیری در نشست خبری",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3511,
+      "name": "کوروش امیدی‌پور",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}
