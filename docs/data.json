@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3508,
+    "people": 3512,
     "academic_candidates": 1696,
     "regional_evidence": 625,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1637
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1641
     },
-    "public_source_records": 3127,
-    "social_public_records": 1626
+    "public_source_records": 3128,
+    "social_public_records": 1630
   },
   "people": [
     {
@@ -77799,6 +77799,74 @@
       "verification": "needs_review",
       "confidence": "low",
       "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "امیدی‌پور معاون امور شهرداری‌های",
+      "type": "پزشکی و سلامت",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "✅ رونمایی از سامانه شهروندسپاری، SDI شهری و پلاک آبی شهر اردکان در سفر دکتر امیدی‌پور معاون امور شهرداری‌های سازمان شهرداری‌ها و دهیاری‌های کشور به شهرستان اردکان، از سامانه شهروندسپاری، SDI شهری و پلاک آبی شهر اردکان رونمایی شد. سامانه شهروندسپاری با فراهم‌کردن امکان مشارکت و تعامل مستقیم مردم در امور شهری، SDI شهری با یکپارچه‌سازی اطلاعات مکانی و پلاک آبی با سامان‌دهی و شناسایی هوشمند املاک و معابر، گامی در مسیر تح",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/Pourdehghan_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "فرنگیس پایدار",
+      "type": "پزشکی و سلامت",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🔹️ آیا میدانید آنفلوانزا میتواند مغز را هم درگیر کند؟ در پی بستری یک بیمار با علائم عصبی و شناسایی ویروس آنفلوانزای A در نمونه مایع مغزی‌نخاعی، عارضه نادر عصبی این بیماری در بیمارستان ضیایی اردکان تشخیص داده شد. خوشبختانه بیمار با اقدامات تشخیصی و درمانی به‌موقع، با وضعیت پایدار تحت مراقبت قرار دارد. درمان و مراقبت از بیمار با تشخیص به موقع دکتر مهدیه اسلامی متخصص داخلی مغز و اعصاب، با مشاوره دکتر فرنگیس پایدار، متخص",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "پیری در نشست خبری",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🔰 تصمیمات فردی در حکمرانی فرهنگی! دو هفته از برگزاری کنسرت رضا بهرام و هزینه ۹ میلیارد تومانی آن می‌گذرد؛ اما همچنان واکنش‌های مثبت و منفی به این رویداد ادامه دارد. موافقان، که عمدتاً از تریبون‌های رسانه‌ای برخوردارند، منتقدان را به مخالفت با شادی مردم متهم می‌کنند و منتقدان نیز ضمن ردّ این اتهام، چنین هزینه گزافی برای دو ساعت شادی زودگذر را جفایی در حق شهر می‌دانند. طبیعی است که در چنین فضایی کمتر کسی نظرش تغییر کند",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "کوروش امیدی‌پور",
+      "type": "پزشکی و سلامت",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "#ویدیو 🌸 پارک بانوان ارغوان؛ هدیه شهرداری و شورای اسلامی اردکان به بانوان شهر 🎉 این مجموعه صبح امروز با حضور دکتر کوروش امیدی‌پور، معاون امور شهرداری‌های سازمان شهرداری‌ها و دهیاری‌های کشور، افتتاح و رسماً به بانوان عزیز اردکان تقدیم شد. 💠 روابط عمومی شهرداری و شورای اسلامی شهر اردکان @sh_ardakan @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
       "locality_claim": "candidate_not_confirmed",
       "access_scope": "public_post"
     }
