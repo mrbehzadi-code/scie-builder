@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3512,
+    "people": 3516,
     "academic_candidates": 1696,
     "regional_evidence": 625,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1641
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1645
     },
-    "public_source_records": 3128,
-    "social_public_records": 1630
+    "public_source_records": 3132,
+    "social_public_records": 1634
   },
   "people": [
     {
@@ -77867,6 +77867,74 @@
       "verification": "needs_review",
       "confidence": "medium",
       "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "حدیثه قیوم‌علی با ارائه",
+      "type": "ظرفیت اجتماعی",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "کسب رتبه دوم در پویش کشوری «ایران آماده» توسط گروه سرود اردکانی گروه‌های سرود «ریحانه خلقت» و «بدرالدجا» اردکان به سرپرستی خانم حدیثه قیوم‌علی با ارائه یک اثر ، در پویش کشوری «ایران آماده» که به همت سازمان پدافند غیرعامل کشور برگزار شد، موفق به کسب رتبه دوم کشوری شدند. در این پویش، ۳۰۰ گروه از سراسر کشور شرکت کرده بودند. @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "روی چهارپایه وسط مینی",
+      "type": "ظرفیت اجتماعی",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "#صدای_مردم مینی بوس اردکان به یزد آقای ... همچنانکه در عکسها مشاهده می‌فرمایید روی صندلی‌های جلوش بار زده و مسافر خانم روی چهارپایه وسط مینی بوس نشسته! این کار هم از جهت بیمه و قانون و شرع مشکل داره، هم از انصاف و اخلاق به دوره. جدای از این قضیه، ایشون در ایام شلوغ هم‌ که صندلی‌ها پر میشه مسافر اضافه روی چهارپایه وسط مینی بوس می‌نشونه و کرایه هم مثل بقیه می‌گیره که هیچ کدومش درست نیست. @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "محسن خالصی",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "باسمه تعالی من به‌طور معمول اهل تماشای تئاتر، فیلم و سینما نیستم؛ اما امشب با دعوت کارگردان محترم نمایش «AK-47»، به همراه حجج‌الاسلام و المسلمین سبحانی‌پور و محیطی، امامان جمعه محترم احمدآباد و موقت اردکان، به تماشای این اثر نشستم. در ابتدای حضور، به کارگردان محترم گفتیم که به دلیل اهمیت حضور در تجمعات مقدس شبانه مردم عزیزمان، تنها فرصت کوتاهی داریم و باید زودتر از سالن خارج شویم؛ حتی درخواست کردیم نمایش زودتر آغاز ش",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "روحانی بازاری‌سازی ارز را",
+      "type": "مدیریت و جامعه",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🔹 دولت آقای روحانی بازاری‌سازی ارز را تجربه کرد و پس از شکست از آن عقب نشست. در دولت شهید رئیسی نیز شک ارزی در ۱۴۰۱ تجربه شد و ظرف چند ماه اصلاح گردید. 🔹 تفاوت دولت چهاردهم این است که تاکنون سه بار (آبان ۱۴۰۳، دی ۱۴۰۴ و آبان ۱۴۰۵) تجربه آزادسازی ارز را تکرار و به سختی شکست خورده است و همچنان اصرار دارد، همین مسیر را طی کند. @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
       "locality_claim": "candidate_not_confirmed",
       "access_scope": "public_post"
     }

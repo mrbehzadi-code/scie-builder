@@ -1,7 +1,7 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3155,
+    "insufficient": 3159,
     "possible": 341,
     "probable": 14,
     "confirmed_by_human": 1,
@@ -53296,6 +53296,58 @@
     {
       "candidate_index": 3511,
       "name": "کوروش امیدی‌پور",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3512,
+      "name": "حدیثه قیوم‌علی با ارائه",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3513,
+      "name": "روی چهارپایه وسط مینی",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3514,
+      "name": "محسن خالصی",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3515,
+      "name": "روحانی بازاری‌سازی ارز را",
       "score": 10,
       "status": "insufficient",
       "reasons": [
