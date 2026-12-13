@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-12",
-  "candidate_count": 3512,
+  "generated_at": "2026-12-13",
+  "candidate_count": 3516,
   "metrics": {
     "openalex_skipped": 1689,
-    "unsupported_or_missing_id": 1751,
+    "unsupported_or_missing_id": 1755,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3440
+    "skipped_total": 3444
   },
   "failures": {},
   "profiles": [
@@ -30706,6 +30706,34 @@
     {
       "candidate_index": 3511,
       "name": "کوروش امیدی‌پور",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3512,
+      "name": "حدیثه قیوم‌علی با ارائه",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3513,
+      "name": "روی چهارپایه وسط مینی",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3514,
+      "name": "محسن خالصی",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3515,
+      "name": "روحانی بازاری‌سازی ارز را",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}

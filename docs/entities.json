@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "metrics": {
-    "candidate_records": 3512,
-    "canonical_entities": 3497,
+    "candidate_records": 3516,
+    "canonical_entities": 3501,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3520,7 +3520,11 @@
     "3508": "scie-entity-03494",
     "3509": "scie-entity-03495",
     "3510": "scie-entity-03496",
-    "3511": "scie-entity-03497"
+    "3511": "scie-entity-03497",
+    "3512": "scie-entity-03498",
+    "3513": "scie-entity-03499",
+    "3514": "scie-entity-03500",
+    "3515": "scie-entity-03501"
   },
   "entities": [
     {
@@ -106681,6 +106685,122 @@
       "primary_name": "کوروش امیدی‌پور",
       "aliases": [
         "کوروش امیدی‌پور"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03498",
+      "candidate_indexes": [
+        3512
+      ],
+      "record_count": 1,
+      "primary_name": "حدیثه قیوم‌علی با ارائه",
+      "aliases": [
+        "حدیثه قیوم‌علی با ارائه"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03499",
+      "candidate_indexes": [
+        3513
+      ],
+      "record_count": 1,
+      "primary_name": "روی چهارپایه وسط مینی",
+      "aliases": [
+        "روی چهارپایه وسط مینی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03500",
+      "candidate_indexes": [
+        3514
+      ],
+      "record_count": 1,
+      "primary_name": "محسن خالصی",
+      "aliases": [
+        "محسن خالصی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03501",
+      "candidate_indexes": [
+        3515
+      ],
+      "record_count": 1,
+      "primary_name": "روحانی بازاری‌سازی ارز را",
+      "aliases": [
+        "روحانی بازاری‌سازی ارز را"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
