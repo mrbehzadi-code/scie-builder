@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T15:02:36Z",
+  "generated_at": "2026-12-14T16:29:03Z",
   "target": 5000,
-  "pool_size": 3516,
+  "pool_size": 3520,
   "new_records": 4,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
@@ -10,7 +10,7 @@
     "دانشگاه‌های داخلی و خارجی": 1,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1645
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1649
   },
   "telegram": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "url": "https://t.me/s/Pourdehghan_ir",
-      "pages": 230,
+      "pages": 231,
       "records": 197,
       "status": "ok"
     }
@@ -107,7 +107,7 @@
     {
       "platform": "eitaa",
       "url": "http://eitaa.com/dorehaye_roshd",
-      "result": "no Ardakan signal in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -317,7 +317,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4099",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -537,7 +537,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4329",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -587,7 +587,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4375",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -647,7 +647,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4442",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -942,7 +942,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4606",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -1102,7 +1102,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4733",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
