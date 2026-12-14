@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-14",
   "metrics": {
-    "candidate_records": 3516,
-    "canonical_entities": 3501,
+    "candidate_records": 3520,
+    "canonical_entities": 3505,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3524,7 +3524,11 @@
     "3512": "scie-entity-03498",
     "3513": "scie-entity-03499",
     "3514": "scie-entity-03500",
-    "3515": "scie-entity-03501"
+    "3515": "scie-entity-03501",
+    "3516": "scie-entity-03502",
+    "3517": "scie-entity-03503",
+    "3518": "scie-entity-03504",
+    "3519": "scie-entity-03505"
   },
   "entities": [
     {
@@ -106801,6 +106805,122 @@
       "primary_name": "روحانی بازاری‌سازی ارز را",
       "aliases": [
         "روحانی بازاری‌سازی ارز را"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03502",
+      "candidate_indexes": [
+        3516
+      ],
+      "record_count": 1,
+      "primary_name": "محمد سپهری اردکانی",
+      "aliases": [
+        "محمد سپهری اردکانی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03503",
+      "candidate_indexes": [
+        3517
+      ],
+      "record_count": 1,
+      "primary_name": "مرتضی طلابی در",
+      "aliases": [
+        "مرتضی طلابی در"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03504",
+      "candidate_indexes": [
+        3518
+      ],
+      "record_count": 1,
+      "primary_name": "احسان موحدیان ایالات متحده",
+      "aliases": [
+        "احسان موحدیان ایالات متحده"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03505",
+      "candidate_indexes": [
+        3519
+      ],
+      "record_count": 1,
+      "primary_name": "سهیلا رضائی تبار",
+      "aliases": [
+        "سهیلا رضائی تبار"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
