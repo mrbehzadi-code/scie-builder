@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T16:29:03Z",
+  "generated_at": "2026-12-15T20:56:59Z",
   "target": 5000,
   "pool_size": 3520,
-  "new_records": 4,
+  "new_records": 0,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
     "Lead-guided OpenAlex Discovery": 23,
@@ -52,7 +52,7 @@
   ],
   "outbound_public_profiles": {
     "instagram": 31,
-    "eitaa": 242
+    "eitaa": 243
   },
   "platform_results": {
     "eitaa": 0,
@@ -107,7 +107,7 @@
     {
       "platform": "eitaa",
       "url": "http://eitaa.com/dorehaye_roshd",
-      "result": "The read operation timed out"
+      "result": "no Ardakan signal in public metadata"
     },
     {
       "platform": "eitaa",
@@ -317,7 +317,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4099",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -587,7 +587,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4375",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -942,7 +942,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4606",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -1323,6 +1323,11 @@
       "platform": "eitaa",
       "url": "https://eitaa.com/noorolhodaa",
       "result": "no Ardakan signal in public metadata"
+    },
+    {
+      "platform": "eitaa",
+      "url": "https://eitaa.com/oghaf_ardakan/9999",
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
