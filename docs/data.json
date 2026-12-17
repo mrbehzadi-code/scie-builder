@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3520,
+    "people": 3521,
     "academic_candidates": 1696,
     "regional_evidence": 625,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1649
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1650
     },
     "public_source_records": 3140,
-    "social_public_records": 1638
+    "social_public_records": 1639
   },
   "people": [
     {
@@ -77994,6 +77994,23 @@
       "type": "پزشکی و سلامت",
       "source": "کانال‌ها و گروه‌های عمومی تلگرام",
       "detail": "کارگاه آموزشی ارزیابی ریسک آلاینده‌ها در محصولات غذایی 🗓 بخش دوم: دوشنبه 23 آذر ماه ساعت 9 صبح 👩🏻‍💻 مدرس: دکتر سهیلا رضائی تبار، پژوهشگر محیط زیست مرکز تحقیقات و آموزش کشاورزی و منابع طبیعی استان یزد 📌 محل برگزاری: سامانه وب کنفرانس تات به آدرس زیر https://vcrooms.areeo.ac.ir/ch/yazdch 🪴 لطفا با گزینه مهمان وارد شوید. 🎺 آنچه در این وبینار ارائه خواهد شد.... ❓ چه عناصر و ترکیباتی بعنوان آلاینده مواد غذائی محسوب می‌شون",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "عراقچی به نمایندگی از",
+      "type": "مدیریت و جامعه",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🎥 مشاور سعید جلیلی، نماینده رهبری در شورای عالی امنیت ملی: آتش‌بس ۱۹ فروردین، بدون مجوز رهبری بود! 🔹 مسعود براتی: آتش‌بس جنگ رمضان، مجوز رهبری را نداشته و مصوبه شعام نبوده. رهبری نیز در پیام خودشان اینگونه توصیف می‌کند: «گر بر فرض، ضرورتا نوبت دوره سکوت صحنه نبرد نظام رسیده باشد». 🔹 تنها چیزی که ما میدانیم این است که آقای عراقچی به نمایندگی از شورای عالی امنیت ملی، روی توییت شهباز شریف درباره آتش‌بس موضع‌گیری کرده که",
       "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
       "evidence": [
         "public Telegram preview",
