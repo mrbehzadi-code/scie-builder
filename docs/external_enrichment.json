@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16",
-  "candidate_count": 3520,
+  "generated_at": "2026-12-17",
+  "candidate_count": 3521,
   "metrics": {
     "openalex_skipped": 1689,
-    "unsupported_or_missing_id": 1759,
+    "unsupported_or_missing_id": 1760,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3448
+    "skipped_total": 3449
   },
   "failures": {},
   "profiles": [
@@ -30762,6 +30762,13 @@
     {
       "candidate_index": 3519,
       "name": "سهیلا رضائی تبار",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3520,
+      "name": "عراقچی به نمایندگی از",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}
