@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T07:53:51Z",
+  "generated_at": "2026-12-18T07:11:48Z",
   "target": 5000,
-  "pool_size": 3521,
-  "new_records": 1,
+  "pool_size": 3523,
+  "new_records": 2,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
     "Lead-guided OpenAlex Discovery": 23,
@@ -10,7 +10,7 @@
     "دانشگاه‌های داخلی و خارجی": 1,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1650
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1652
   },
   "telegram": [
     {
@@ -34,7 +34,7 @@
     {
       "url": "https://t.me/s/ardakaneemrooz_ir",
       "pages": 240,
-      "records": 402,
+      "records": 403,
       "status": "ok"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "url": "https://t.me/s/Pourdehghan_ir",
-      "pages": 231,
+      "pages": 232,
       "records": 198,
       "status": "ok"
     }
@@ -247,7 +247,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4008",
-      "result": "The read operation timed out"
+      "result": "no person name in public metadata"
     },
     {
       "platform": "eitaa",
@@ -1402,7 +1402,7 @@
     {
       "platform": "instagram",
       "url": "https://www.instagram.com/p/CJZJKDvgzbx/",
-      "result": "no person name in public metadata"
+      "result": "no Ardakan signal in public metadata"
     },
     {
       "platform": "instagram",
