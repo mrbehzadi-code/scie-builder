@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "metrics": {
-    "candidate_records": 3521,
-    "canonical_entities": 3506,
+    "candidate_records": 3523,
+    "canonical_entities": 3508,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3529,7 +3529,9 @@
     "3517": "scie-entity-03503",
     "3518": "scie-entity-03504",
     "3519": "scie-entity-03505",
-    "3520": "scie-entity-03506"
+    "3520": "scie-entity-03506",
+    "3521": "scie-entity-03507",
+    "3522": "scie-entity-03508"
   },
   "entities": [
     {
@@ -106951,6 +106953,64 @@
       "primary_name": "عراقچی به نمایندگی از",
       "aliases": [
         "عراقچی به نمایندگی از"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03507",
+      "candidate_indexes": [
+        3521
+      ],
+      "record_count": 1,
+      "primary_name": "دکتر آورده‌اند",
+      "aliases": [
+        "دکتر آورده‌اند"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03508",
+      "candidate_indexes": [
+        3522
+      ],
+      "record_count": 1,
+      "primary_name": "می‌گوید زهرا آقا را",
+      "aliases": [
+        "می‌گوید زهرا آقا را"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"

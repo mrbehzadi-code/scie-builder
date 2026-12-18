@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17",
-  "candidate_count": 3521,
+  "generated_at": "2026-12-18",
+  "candidate_count": 3523,
   "metrics": {
     "openalex_skipped": 1689,
-    "unsupported_or_missing_id": 1760,
+    "unsupported_or_missing_id": 1762,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3449
+    "skipped_total": 3451
   },
   "failures": {},
   "profiles": [
@@ -30769,6 +30769,20 @@
     {
       "candidate_index": 3520,
       "name": "عراقچی به نمایندگی از",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3521,
+      "name": "دکتر آورده‌اند",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3522,
+      "name": "می‌گوید زهرا آقا را",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}
