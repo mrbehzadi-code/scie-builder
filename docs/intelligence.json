@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18",
-  "candidate_count": 3523,
+  "generated_at": "2026-12-19",
+  "candidate_count": 3524,
   "metrics": {
-    "unique_name_keys": 3427,
+    "unique_name_keys": 3428,
     "possible_duplicate_groups": 91,
     "variant_duplicate_groups": 21,
     "stable_identifier_duplicate_groups": 15,
     "quality_strong": 5,
-    "quality_medium": 3431,
+    "quality_medium": 3432,
     "quality_weak": 87,
     "shared_organization_groups": 102,
     "shared_location_groups": 7,
-    "evidence_items": 8257,
+    "evidence_items": 8259,
     "organizations_detected": 236,
     "locations_detected": 11
   },
   "sources": {
     "OpenAlex Discovery": 1673,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1652,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1653,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub Discovery": 65,
@@ -54,7 +54,7 @@
     "کاندیدای کشف از سرنخ": 22,
     "پزشکی و سلامت": 791,
     "مدیریت و جامعه": 128,
-    "فرهنگ و هنر": 25,
+    "فرهنگ و هنر": 26,
     "فنی و مهندسی": 112,
     "ظرفیت اجتماعی": 210,
     "دانش و دانشگاه": 375,
@@ -125,8 +125,8 @@
     "query: بهزادی مقدم": 5,
     "lead: محمود فرزان": 1,
     "query: محمود فرزان": 1,
-    "public Telegram preview": 1641,
-    "Ardakan keyword in same public post": 606,
+    "public Telegram preview": 1642,
+    "Ardakan keyword in same public post": 607,
     "public author profile": 1381,
     "lead: دشتی اردکانی": 1,
     "query: دشتی اردکانی": 1,
@@ -56568,6 +56568,22 @@
         "location",
         "named_source"
       ]
+    },
+    {
+      "candidate_index": 3523,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
     }
   ],
   "organization_links": [
@@ -59681,9 +59697,10 @@
         3519,
         3520,
         3521,
-        3522
+        3522,
+        3523
       ],
-      "count": 1641
+      "count": 1642
     }
   ],
   "notice": "Signals are analytical candidates, not verified identities or relationships."
