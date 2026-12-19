@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3523,
+    "people": 3524,
     "academic_candidates": 1696,
     "regional_evidence": 625,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1652
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1653
     },
-    "public_source_records": 3141,
-    "social_public_records": 1641
+    "public_source_records": 3143,
+    "social_public_records": 1642
   },
   "people": [
     {
@@ -78054,6 +78054,23 @@
       "verification": "needs_review",
       "confidence": "low",
       "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "هانیه هاشمی با تهیه",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🍞 به بهانه جشنواره غذای اردکان؛ #قسمت_دوم 🌿 این بار به سراغ یکی دیگر از طعم‌های اصیل و خاطره‌انگیز سفره‌های اردکانی آمده‌ایم؛ نان تافتون پیازی، نانی سنتی با عطر و طعمی دلنشین که یادآور هنر و مهارت بانوان این دیار در حفظ سنت‌های آشپزی بومی است. 🎥 در این قسمت، خانم هانیه هاشمی با تهیه و ثبت این ویدئو، ما را با شیوه پخت این نان سنتی و بخشی از فرهنگ غذایی اردکان آشنا می‌کند. 📅 ۲۹ آذرماه لغایت ۴ دی‌ماه ۱۴۰۵ 📍 اردکان، سالن",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
       "locality_claim": "candidate_not_confirmed",
       "access_scope": "public_post"
     }
