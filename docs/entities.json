@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "metrics": {
-    "candidate_records": 3524,
-    "canonical_entities": 3509,
+    "candidate_records": 3527,
+    "canonical_entities": 3512,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3532,7 +3532,10 @@
     "3520": "scie-entity-03506",
     "3521": "scie-entity-03507",
     "3522": "scie-entity-03508",
-    "3523": "scie-entity-03509"
+    "3523": "scie-entity-03509",
+    "3524": "scie-entity-03510",
+    "3525": "scie-entity-03511",
+    "3526": "scie-entity-03512"
   },
   "entities": [
     {
@@ -107041,6 +107044,93 @@
       "primary_name": "هانیه هاشمی با تهیه",
       "aliases": [
         "هانیه هاشمی با تهیه"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03510",
+      "candidate_indexes": [
+        3524
+      ],
+      "record_count": 1,
+      "primary_name": "هانیه هاشمی",
+      "aliases": [
+        "هانیه هاشمی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03511",
+      "candidate_indexes": [
+        3525
+      ],
+      "record_count": 1,
+      "primary_name": "بیژن عبدالکریمی استاد فلسفه",
+      "aliases": [
+        "بیژن عبدالکریمی استاد فلسفه"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03512",
+      "candidate_indexes": [
+        3526
+      ],
+      "record_count": 1,
+      "primary_name": "فرشاد مومنی",
+      "aliases": [
+        "فرشاد مومنی"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
