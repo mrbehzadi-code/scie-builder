@@ -1,7 +1,7 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3165,
+    "insufficient": 3168,
     "possible": 343,
     "probable": 14,
     "confirmed_by_human": 1,
@@ -53464,6 +53464,45 @@
     {
       "candidate_index": 3523,
       "name": "هانیه هاشمی با تهیه",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3524,
+      "name": "هانیه هاشمی",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3525,
+      "name": "بیژن عبدالکریمی استاد فلسفه",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3526,
+      "name": "فرشاد مومنی",
       "score": 10,
       "status": "insufficient",
       "reasons": [

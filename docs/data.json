@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3524,
+    "people": 3527,
     "academic_candidates": 1696,
     "regional_evidence": 625,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1653
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1656
     },
-    "public_source_records": 3143,
-    "social_public_records": 1642
+    "public_source_records": 3144,
+    "social_public_records": 1645
   },
   "people": [
     {
@@ -78071,6 +78071,57 @@
       "verification": "needs_review",
       "confidence": "medium",
       "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "هانیه هاشمی",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🍃 به بهانه جشنواره غذای اردکان؛ #قسمت_سوم 🥖 «لَتیرگ»؛ نان سنتی و اصیل اردکان این بار در سومین قسمت از معرفی خوراک‌ها و نان‌های سنتی اردکان، پای صحبت بانوی اردکانی می‌نشینیم که با مهارت و تجربه خود، شیوه تهیه و پخت نان محلی «لَتیرُگ» را آموزش می‌دهد. لَتیرُگ، یکی از نان‌های سنتی و بومی اردکان است که عطر و طعم آن با خاطرات سفره‌های قدیمی این دیار گره خورده است؛ میراثی ارزشمند که حفظ شیوه پخت و انتقال آن به نسل‌های آیند",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "بیژن عبدالکریمی استاد فلسفه",
+      "type": "پزشکی و سلامت",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "دکتر بیژن عبدالکریمی استاد فلسفه: صرف‌نظر از اینکه مسلمان باشیم یا نباشیم و نظریه ولایت فقیه را بپذیریم یا نه، کارکرد آن در ایران درست بوده است. 🔹 این ساختار توانسته برای کشور استقلال سیاسی ایجاد کند و در برابر قدرت‌های سلطه‌گر مقاومت نماید. 🔹 در نتیجه همین کارکرد، ایرانِ ضعیف و ذلیلِ دوران شاه به یک قدرت منطقه‌ای و کنشگری فعال در عرصه بین‌الملل تبدیل شده است. @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "فرشاد مومنی",
+      "type": "پزشکی و سلامت",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "⭕️ قحطی کجا بود؟ اتفاقا ثابت می‌کنم دولت با حذف ارز ترجیحی، قحطی را به بخش بزرگی از مردم ایران تحمیل کرد/ مسئول وضعیت فعلی اقتصاد کشور دشمن نیست/ متاسفانه در دولت پزشکیان تقصیر سخنان و اقدامات خودشان را بر گردن دشمن می‌اندازند! دکتر فرشاد مومنی، استاد اقتصاد دانشگاه علامه: 🔹 روی چه حسابی رئیس‌جمهور ادعا کرده که اگر ارز ترجیحی حذف نمی‌شد قحطی رخ می‌داد؟/ چنین سخنی آنهم پس از فاجعه ۱۸ و ۱۹ دی شرم‌آور است. @ardakaneemro",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
       "locality_claim": "candidate_not_confirmed",
       "access_scope": "public_post"
     }
