@@ -1,7 +1,7 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3168,
+    "insufficient": 3170,
     "possible": 343,
     "probable": 14,
     "confirmed_by_human": 1,
@@ -53503,6 +53503,36 @@
     {
       "candidate_index": 3526,
       "name": "فرشاد مومنی",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3527,
+      "name": "M.R. Ardakani",
+      "score": 18,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "نام یا نام خانوادگی اردکانی (نشانهٔ ضعیف)",
+          "weight": 8
+        },
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3528,
+      "name": "نصیری طوسی",
       "score": 10,
       "status": "insufficient",
       "reasons": [

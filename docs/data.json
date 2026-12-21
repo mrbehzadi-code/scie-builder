@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3527,
-    "academic_candidates": 1696,
+    "people": 3529,
+    "academic_candidates": 1697,
     "regional_evidence": 625,
     "sources": {
       "GitHub Discovery": 65,
       "Lead-guided OpenAlex Discovery": 23,
-      "OpenAlex Discovery": 1673,
+      "OpenAlex Discovery": 1674,
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1656
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1657
     },
-    "public_source_records": 3144,
-    "social_public_records": 1645
+    "public_source_records": 3148,
+    "social_public_records": 1646
   },
   "people": [
     {
@@ -78122,6 +78122,40 @@
       "verification": "needs_review",
       "confidence": "low",
       "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "M.R. Ardakani",
+      "type": "کاندیدای پژوهشی",
+      "source": "OpenAlex Discovery",
+      "detail": "1 اثر علمی",
+      "location": "—",
+      "evidence": [
+        "OpenAlex author search",
+        "query: ardakani",
+        "public author profile"
+      ],
+      "url": "https://openalex.org/A5169683225",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "locality_claim": "surname_or_profile_signal_not_confirmed",
+      "public_evidence_score": 55
+    },
+    {
+      "name": "نصیری طوسی",
+      "type": "پزشکی و سلامت",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "✅ چند مقام ملی در دو سال‌ونیم گذشته به اردکان سفر کرده‌اند؟ طی دو سال‌ونیم اخیر یعنی از ۷ خرداد ۱۴۰۳ تا پایان ماه آذر ۱۴۰۵، تعداد ۲۵ سفر و حضور از سوی ۲۲ مقام ملی به‌دعوت نمایندۀ مردم اردکان در شهرستان ثبت شده است. حمیدرضا خان‌محمدی، محمد اتابک و طاهر موهبتی هرکدام دو بار به شهرستان سفر کرده‌اند. در این گزارش، بر اهداف و دستاوردهای این سفرها مروری اجمالی شده است. 📅 ۱۶ خرداد ۱۴۰۳ | حمیدرضا خان‌محمدی ـ معاون وزیر و رئی",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/Pourdehghan_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
       "locality_claim": "candidate_not_confirmed",
       "access_scope": "public_post"
     }
