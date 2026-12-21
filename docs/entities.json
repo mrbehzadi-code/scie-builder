@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "metrics": {
-    "candidate_records": 3527,
-    "canonical_entities": 3512,
+    "candidate_records": 3529,
+    "canonical_entities": 3514,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3535,7 +3535,9 @@
     "3523": "scie-entity-03509",
     "3524": "scie-entity-03510",
     "3525": "scie-entity-03511",
-    "3526": "scie-entity-03512"
+    "3526": "scie-entity-03512",
+    "3527": "scie-entity-03513",
+    "3528": "scie-entity-03514"
   },
   "entities": [
     {
@@ -107137,6 +107139,64 @@
       ],
       "source_urls": [
         "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03513",
+      "candidate_indexes": [
+        3527
+      ],
+      "record_count": 1,
+      "primary_name": "M.R. Ardakani",
+      "aliases": [
+        "M.R. Ardakani"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5169683225"
+      ],
+      "organizations": [],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5169683225"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03514",
+      "candidate_indexes": [
+        3528
+      ],
+      "record_count": 1,
+      "primary_name": "نصیری طوسی",
+      "aliases": [
+        "نصیری طوسی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/Pourdehghan_ir"
       ],
       "organizations": [],
       "locations": [

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20",
-  "candidate_count": 3527,
+  "generated_at": "2026-12-21",
+  "candidate_count": 3529,
   "metrics": {
-    "openalex_skipped": 1689,
-    "unsupported_or_missing_id": 1766,
+    "openalex_skipped": 1690,
+    "unsupported_or_missing_id": 1767,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3455
+    "skipped_total": 3457
   },
   "failures": {},
   "profiles": [
@@ -30811,6 +30811,23 @@
     {
       "candidate_index": 3526,
       "name": "فرشاد مومنی",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3527,
+      "name": "M.R. Ardakani",
+      "provider": "OpenAlex",
+      "status": "skipped",
+      "data": {
+        "provider": "OpenAlex",
+        "skipped": "OPENALEX_API_KEY not configured and no cached academic record"
+      }
+    },
+    {
+      "candidate_index": 3528,
+      "name": "نصیری طوسی",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}

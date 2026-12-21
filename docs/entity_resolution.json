@@ -1,14 +1,14 @@
 {
-  "input_count": 3527,
+  "input_count": 3529,
   "group_count": 127,
-  "pair_count": 141,
+  "pair_count": 143,
   "decision_counts": {
     "SAME_PERSON": 15,
     "LIKELY_SAME_PERSON": 44,
-    "UNCERTAIN": 82,
+    "UNCERTAIN": 84,
     "LIKELY_DIFFERENT_PERSON": 0
   },
-  "human_review_count": 126,
+  "human_review_count": 128,
   "pairs": [
     {
       "candidate_a": 5,
@@ -1585,6 +1585,58 @@
       ],
       "human_review_required": true,
       "explanation": "Conflicting organization/location evidence prevents a safe automatic merge."
+    },
+    {
+      "candidate_a": 690,
+      "candidate_b": 3527,
+      "name_a": "M R Ardakani",
+      "name_b": "M.R. Ardakani",
+      "decision": "UNCERTAIN",
+      "score": 1.0,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "type": "name",
+          "result": "strong_match",
+          "score": 1.0
+        }
+      ],
+      "missing_evidence": [
+        "academic",
+        "location",
+        "organization",
+        "publication",
+        "technical"
+      ],
+      "conflicts": [],
+      "human_review_required": true,
+      "explanation": "Evidence is insufficient for a safe identity decision; human review is required."
+    },
+    {
+      "candidate_a": 1164,
+      "candidate_b": 3527,
+      "name_a": "M.R.Ardakani",
+      "name_b": "M.R. Ardakani",
+      "decision": "UNCERTAIN",
+      "score": 1.0,
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "type": "name",
+          "result": "strong_match",
+          "score": 1.0
+        }
+      ],
+      "missing_evidence": [
+        "academic",
+        "location",
+        "organization",
+        "publication",
+        "technical"
+      ],
+      "conflicts": [],
+      "human_review_required": true,
+      "explanation": "Evidence is insufficient for a safe identity decision; human review is required."
     },
     {
       "candidate_a": 692,
