@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "metrics": {
-    "candidate_records": 3529,
-    "canonical_entities": 3514,
+    "candidate_records": 3534,
+    "canonical_entities": 3519,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3537,7 +3537,12 @@
     "3525": "scie-entity-03511",
     "3526": "scie-entity-03512",
     "3527": "scie-entity-03513",
-    "3528": "scie-entity-03514"
+    "3528": "scie-entity-03514",
+    "3529": "scie-entity-03515",
+    "3530": "scie-entity-03516",
+    "3531": "scie-entity-03517",
+    "3532": "scie-entity-03518",
+    "3533": "scie-entity-03519"
   },
   "entities": [
     {
@@ -107197,6 +107202,151 @@
       ],
       "source_urls": [
         "https://t.me/s/Pourdehghan_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03515",
+      "candidate_indexes": [
+        3529
+      ],
+      "record_count": 1,
+      "primary_name": "حسن عابدی متخصص قلب",
+      "aliases": [
+        "حسن عابدی متخصص قلب"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03516",
+      "candidate_indexes": [
+        3530
+      ],
+      "record_count": 1,
+      "primary_name": "زهرا دهقانی کارشناس ارشد",
+      "aliases": [
+        "زهرا دهقانی کارشناس ارشد"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03517",
+      "candidate_indexes": [
+        3531
+      ],
+      "record_count": 1,
+      "primary_name": "زهرا فلاح کارشناس ارشد",
+      "aliases": [
+        "زهرا فلاح کارشناس ارشد"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03518",
+      "candidate_indexes": [
+        3532
+      ],
+      "record_count": 1,
+      "primary_name": "سید احمد یاسین کارشناس",
+      "aliases": [
+        "سید احمد یاسین کارشناس"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03519",
+      "candidate_indexes": [
+        3533
+      ],
+      "record_count": 1,
+      "primary_name": "موسوی مطلق به پزشکیان",
+      "aliases": [
+        "موسوی مطلق به پزشکیان"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
       ],
       "organizations": [],
       "locations": [

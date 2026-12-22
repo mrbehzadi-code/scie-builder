@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21",
-  "candidate_count": 3529,
+  "generated_at": "2026-12-22",
+  "candidate_count": 3534,
   "metrics": {
-    "unique_name_keys": 3432,
+    "unique_name_keys": 3437,
     "possible_duplicate_groups": 91,
     "variant_duplicate_groups": 21,
     "stable_identifier_duplicate_groups": 15,
     "quality_strong": 5,
-    "quality_medium": 3437,
+    "quality_medium": 3442,
     "quality_weak": 87,
     "shared_organization_groups": 102,
     "shared_location_groups": 7,
-    "evidence_items": 8270,
+    "evidence_items": 8280,
     "organizations_detected": 236,
     "locations_detected": 11
   },
   "sources": {
     "OpenAlex Discovery": 1674,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1657,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1662,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub Discovery": 65,
@@ -52,7 +52,7 @@
     "مهندسی / معماری": 1,
     "کارآفرینی / صنایع غذایی": 1,
     "کاندیدای کشف از سرنخ": 22,
-    "پزشکی و سلامت": 794,
+    "پزشکی و سلامت": 799,
     "مدیریت و جامعه": 128,
     "فرهنگ و هنر": 27,
     "فنی و مهندسی": 112,
@@ -125,12 +125,12 @@
     "query: بهزادی مقدم": 5,
     "lead: محمود فرزان": 1,
     "query: محمود فرزان": 1,
-    "public Telegram preview": 1646,
+    "public Telegram preview": 1651,
     "Ardakan keyword in same public post": 609,
     "public author profile": 1382,
     "lead: دشتی اردکانی": 1,
     "query: دشتی اردکانی": 1,
-    "professional name in an Ardakan-focused public channel": 1037
+    "professional name in an Ardakan-focused public channel": 1042
   },
   "possible_duplicates": [
     {
@@ -56664,6 +56664,86 @@
         "location",
         "named_source"
       ]
+    },
+    {
+      "candidate_index": 3529,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
+    },
+    {
+      "candidate_index": 3530,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
+    },
+    {
+      "candidate_index": 3531,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
+    },
+    {
+      "candidate_index": 3532,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
+    },
+    {
+      "candidate_index": 3533,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
     }
   ],
   "organization_links": [
@@ -59782,9 +59862,14 @@
         3524,
         3525,
         3526,
-        3528
+        3528,
+        3529,
+        3530,
+        3531,
+        3532,
+        3533
       ],
-      "count": 1646
+      "count": 1651
     }
   ],
   "notice": "Signals are analytical candidates, not verified identities or relationships."
