@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3534,
+    "people": 3536,
     "academic_candidates": 1697,
     "regional_evidence": 625,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1662
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1664
     },
-    "public_source_records": 3149,
-    "social_public_records": 1651
+    "public_source_records": 3154,
+    "social_public_records": 1653
   },
   "people": [
     {
@@ -78232,6 +78232,40 @@
       "type": "پزشکی و سلامت",
       "source": "کانال‌ها و گروه‌های عمومی تلگرام",
       "detail": "🔻 پاسخ مختصر و مفید حجت الاسلام موسوی مطلق به پزشکیان @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "سیّده هدیٰ حسینی فرزند",
+      "type": "ظرفیت اجتماعی",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "دعوت فرزند گرامی رهبر شهید انقلاب اسلامی برای اهدای تلاوت آیاتی از قرآن، به روح مطهر حضرت آیت‌الله العظمی شهید خامنه‌ای اعلی‌الله‌مقامه‌ و همه پدران شهید هم‌زمان با عید میلاد حضرت امیرالمؤمنین علیه‌السلام و روز پدر، سرکار خانم سیّده هدیٰ حسینی فرزند گرامی رهبر شهید انقلاب اسلامی در پیامی با تقدیر از ابتکار دو فرزند شهید محمد سبزه‌ای در اهدای قرآن به پدر شهیدشان، از همه‌ی برادران و خواهران ایمانی خود دعوت کرد تا آیاتی",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "شهردار بنده یه موضوعی",
+      "type": "مدیریت و جامعه",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "#صدای_مردم سلام و عرض ادب خدمت آقای شهردار بنده یه موضوعی رو مخاسم باتون در میون بزارم میدان خاتمی که مطمئن هسم مدونین که اونجا هر شب پرچم گردانی هست و اون عکسی که درباره تبلیغات روی بنر گذاشتین یه خرده مزنه تو ذوق ادم اگه مشه بی زحمت به جای اون عکس یه عکس از رهبر شهیدمون و اقا سید مجتبی بزارید ممنون @ardakaneemrooz_ir",
       "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
       "evidence": [
         "public Telegram preview",
