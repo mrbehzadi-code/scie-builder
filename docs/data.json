@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3536,
-    "academic_candidates": 1697,
-    "regional_evidence": 625,
+    "people": 3540,
+    "academic_candidates": 1698,
+    "regional_evidence": 626,
     "sources": {
       "GitHub Discovery": 65,
       "Lead-guided OpenAlex Discovery": 23,
-      "OpenAlex Discovery": 1674,
+      "OpenAlex Discovery": 1675,
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1664
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1667
     },
-    "public_source_records": 3154,
-    "social_public_records": 1653
+    "public_source_records": 3157,
+    "social_public_records": 1656
   },
   "people": [
     {
@@ -78266,6 +78266,74 @@
       "type": "مدیریت و جامعه",
       "source": "کانال‌ها و گروه‌های عمومی تلگرام",
       "detail": "#صدای_مردم سلام و عرض ادب خدمت آقای شهردار بنده یه موضوعی رو مخاسم باتون در میون بزارم میدان خاتمی که مطمئن هسم مدونین که اونجا هر شب پرچم گردانی هست و اون عکسی که درباره تبلیغات روی بنر گذاشتین یه خرده مزنه تو ذوق ادم اگه مشه بی زحمت به جای اون عکس یه عکس از رهبر شهیدمون و اقا سید مجتبی بزارید ممنون @ardakaneemrooz_ir",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "professional name in an Ardakan-focused public channel"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "low",
+      "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "حت اله عبدی اردکانی",
+      "type": "کاندیدای پژوهشی",
+      "source": "OpenAlex Discovery",
+      "detail": "1 اثر علمی · Shiraz University",
+      "location": "—",
+      "evidence": [
+        "OpenAlex author search",
+        "query: اردکانی",
+        "public author profile"
+      ],
+      "url": "https://openalex.org/A5167750361",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "locality_claim": "surname_or_profile_signal_not_confirmed",
+      "public_evidence_score": 35
+    },
+    {
+      "name": "پور قیومی مسئول اداره",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "📣 استقبال پرشور مردم متدین شهرستان اردکان از مراسم معنوی اعتکاف آمار متکفین شهرستان اردکان توسط حجت‌الاسلام پورقیومی دبیر ستاد اعتکاف این شهرستان بشرح ذیل اعلام شد 🔹 معتکفین شهر اردکان ۲۷۶۵ نفر که ۱۹۲۱ نفر خواهر و ۸۴۴ نفر برادر 🔹 معتکفین بخش مرکزی ۱۰۱۴ نفر 🔹 معتکفین بخش عقدا ۷۹۶ نفر 🔹 معتکفین بخش خرانق ۶۷ نفر 🟢 به گفته حجت الاسلام پور قیومی مسئول اداره تبلیغات اسلامی شهرستان اردکان امسال معتکفین متعدد با سلیقه های مت",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "پورقیومی دبیر ستاد اعتکاف",
+      "type": "فرهنگ و هنر",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "📣 استقبال پرشور مردم متدین شهرستان اردکان از مراسم معنوی اعتکاف آمار متکفین شهرستان اردکان توسط حجت‌الاسلام پورقیومی دبیر ستاد اعتکاف این شهرستان بشرح ذیل اعلام شد 🔹 معتکفین شهر اردکان ۲۷۶۵ نفر که ۱۹۲۱ نفر خواهر و ۸۴۴ نفر برادر 🔹 معتکفین بخش مرکزی ۱۰۱۴ نفر 🔹 معتکفین بخش عقدا ۷۹۶ نفر 🔹 معتکفین بخش خرانق ۶۷ نفر 🟢 به گفته حجت الاسلام پور قیومی مسئول اداره تبلیغات اسلامی شهرستان اردکان امسال معتکفین متعدد با سلیقه های مت",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "والمسلمین محمدی گلپایگانی",
+      "type": "مدیریت و جامعه",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🎥 حجت‌الاسلام والمسلمین محمدی گلپایگانی، رئیس دفتر رهبر شهید انقلاب در خصوص وصیت‌نامه رهبر شهید انقلاب @ardakaneemrooz_ir",
       "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
       "evidence": [
         "public Telegram preview",
