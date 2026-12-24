@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23",
-  "candidate_count": 3536,
+  "generated_at": "2026-12-24",
+  "candidate_count": 3540,
   "metrics": {
-    "unique_name_keys": 3439,
+    "unique_name_keys": 3443,
     "possible_duplicate_groups": 91,
     "variant_duplicate_groups": 21,
     "stable_identifier_duplicate_groups": 15,
     "quality_strong": 5,
-    "quality_medium": 3444,
+    "quality_medium": 3448,
     "quality_weak": 87,
     "shared_organization_groups": 102,
     "shared_location_groups": 7,
-    "evidence_items": 8284,
+    "evidence_items": 8293,
     "organizations_detected": 236,
     "locations_detected": 11
   },
   "sources": {
-    "OpenAlex Discovery": 1674,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1664,
+    "OpenAlex Discovery": 1675,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1667,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub Discovery": 65,
@@ -25,7 +25,7 @@
     "Lead-guided OpenAlex Discovery": 23
   },
   "capacity_types": {
-    "کاندیدای پژوهشی": 1671,
+    "کاندیدای پژوهشی": 1672,
     "ورزش / والیبال": 8,
     "سایر": 86,
     "فنی / دانش‌بنیان": 1,
@@ -53,15 +53,15 @@
     "کارآفرینی / صنایع غذایی": 1,
     "کاندیدای کشف از سرنخ": 22,
     "پزشکی و سلامت": 799,
-    "مدیریت و جامعه": 129,
-    "فرهنگ و هنر": 27,
+    "مدیریت و جامعه": 130,
+    "فرهنگ و هنر": 29,
     "فنی و مهندسی": 112,
     "ظرفیت اجتماعی": 211,
     "دانش و دانشگاه": 375,
     "کاندیدای معرفی‌شده به اطلس": 1
   },
   "evidence_types": {
-    "OpenAlex author search": 1671,
+    "OpenAlex author search": 1672,
     "query: ardakan": 63,
     "query: ardakani": 1098,
     "Public sports report": 10,
@@ -81,7 +81,7 @@
     "Birthplace: Ardakan": 2,
     "ResearchGate profile": 6,
     "Profile name and academic record": 1,
-    "query: اردکانی": 481,
+    "query: اردکانی": 482,
     "query: اردکان": 29,
     "Current institution: Ardakan University": 3,
     "location: Ardakan": 5,
@@ -125,12 +125,12 @@
     "query: بهزادی مقدم": 5,
     "lead: محمود فرزان": 1,
     "query: محمود فرزان": 1,
-    "public Telegram preview": 1653,
-    "Ardakan keyword in same public post": 609,
-    "public author profile": 1382,
+    "public Telegram preview": 1656,
+    "Ardakan keyword in same public post": 611,
+    "public author profile": 1383,
     "lead: دشتی اردکانی": 1,
     "query: دشتی اردکانی": 1,
-    "professional name in an Ardakan-focused public channel": 1044
+    "professional name in an Ardakan-focused public channel": 1045
   },
   "possible_duplicates": [
     {
@@ -56776,6 +56776,70 @@
         "location",
         "named_source"
       ]
+    },
+    {
+      "candidate_index": 3536,
+      "score": 65,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 3,
+      "has_location": false,
+      "has_organization": true,
+      "reasons": [
+        "source_url",
+        "evidence:3",
+        "ardakan_signal",
+        "organization",
+        "structured_academic_source"
+      ]
+    },
+    {
+      "candidate_index": 3537,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
+    },
+    {
+      "candidate_index": 3538,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
+    },
+    {
+      "candidate_index": 3539,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
     }
   ],
   "organization_links": [
@@ -56916,9 +56980,10 @@
         1374,
         1391,
         1508,
-        3280
+        3280,
+        3536
       ],
-      "count": 12
+      "count": 13
     },
     {
       "organization": "kashan university of medical sciences",
@@ -59901,9 +59966,12 @@
         3532,
         3533,
         3534,
-        3535
+        3535,
+        3537,
+        3538,
+        3539
       ],
-      "count": 1653
+      "count": 1656
     }
   ],
   "notice": "Signals are analytical candidates, not verified identities or relationships."

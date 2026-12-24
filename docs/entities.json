@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "metrics": {
-    "candidate_records": 3536,
-    "canonical_entities": 3521,
+    "candidate_records": 3540,
+    "canonical_entities": 3525,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3544,7 +3544,11 @@
     "3532": "scie-entity-03518",
     "3533": "scie-entity-03519",
     "3534": "scie-entity-03520",
-    "3535": "scie-entity-03521"
+    "3535": "scie-entity-03521",
+    "3536": "scie-entity-03522",
+    "3537": "scie-entity-03523",
+    "3538": "scie-entity-03524",
+    "3539": "scie-entity-03525"
   },
   "entities": [
     {
@@ -107401,6 +107405,124 @@
       "primary_name": "شهردار بنده یه موضوعی",
       "aliases": [
         "شهردار بنده یه موضوعی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03522",
+      "candidate_indexes": [
+        3536
+      ],
+      "record_count": 1,
+      "primary_name": "حت اله عبدی اردکانی",
+      "aliases": [
+        "حت اله عبدی اردکانی"
+      ],
+      "sources": [
+        "OpenAlex Discovery"
+      ],
+      "source_urls": [
+        "https://openalex.org/A5167750361"
+      ],
+      "organizations": [
+        "Shiraz University"
+      ],
+      "locations": [],
+      "identifiers": {
+        "openalex_ids": [
+          "A5167750361"
+        ],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03523",
+      "candidate_indexes": [
+        3537
+      ],
+      "record_count": 1,
+      "primary_name": "پور قیومی مسئول اداره",
+      "aliases": [
+        "پور قیومی مسئول اداره"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03524",
+      "candidate_indexes": [
+        3538
+      ],
+      "record_count": 1,
+      "primary_name": "پورقیومی دبیر ستاد اعتکاف",
+      "aliases": [
+        "پورقیومی دبیر ستاد اعتکاف"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03525",
+      "candidate_indexes": [
+        3539
+      ],
+      "record_count": 1,
+      "primary_name": "والمسلمین محمدی گلپایگانی",
+      "aliases": [
+        "والمسلمین محمدی گلپایگانی"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
