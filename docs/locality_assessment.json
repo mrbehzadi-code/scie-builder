@@ -1,7 +1,7 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3179,
+    "insufficient": 3181,
     "possible": 345,
     "probable": 14,
     "confirmed_by_human": 1,
@@ -53688,6 +53688,32 @@
     {
       "candidate_index": 3539,
       "name": "والمسلمین محمدی گلپایگانی",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3540,
+      "name": "مسئولی که پی‌درپی گزارش",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3541,
+      "name": "پوردهقان نیست",
       "score": 10,
       "status": "insufficient",
       "reasons": [

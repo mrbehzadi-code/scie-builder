@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "notice": "Discovery snapshot: recall-first candidate pool. Candidates are not confirmed identities.",
   "target": 5000,
   "stats": {
     "web_records": 6,
-    "people": 3540,
+    "people": 3542,
     "academic_candidates": 1698,
     "regional_evidence": 626,
     "sources": {
@@ -14,10 +14,10 @@
       "دانشگاه‌های داخلی و خارجی": 1,
       "وب عمومی و رسانه‌ها": 106,
       "پایگاه‌های رسمی و سازمانی": 3,
-      "کانال‌ها و گروه‌های عمومی تلگرام": 1667
+      "کانال‌ها و گروه‌های عمومی تلگرام": 1669
     },
     "public_source_records": 3160,
-    "social_public_records": 1656
+    "social_public_records": 1658
   },
   "people": [
     {
@@ -78343,6 +78343,40 @@
       "verification": "needs_review",
       "confidence": "low",
       "public_evidence_score": 45,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "مسئولی که پی‌درپی گزارش",
+      "type": "ظرفیت اجتماعی",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🔷 هوای آلوده اردکان؛ وعده‌ها کجاست؟ ▪️ با اینکه بسیاری از صنایع به‌دلیل کمبود انرژی تعطیل شده‌اند یا فعالیتشان را به‌طور چشمگیری کاهش داده‌اند، انتظار می‌رود هوای پاک‌تری داشته باشیم؛ اما آلودگی هوای اردکان همچنان ادامه دارد. حالا تصور کنید روزی کمبود انرژی نداشته باشیم و صنایع با تمام ظرفیت فعالیت کنند؛ در آن صورت، مشکل آلودگی اردکان چگونه حل خواهد شد؟ ▪️ آقای مسئولی که پی‌درپی گزارش عملکرد می‌دهید و چنان سخن می‌گوی",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
+      "locality_claim": "candidate_not_confirmed",
+      "access_scope": "public_post"
+    },
+    {
+      "name": "پوردهقان نیست",
+      "type": "فنی و مهندسی",
+      "source": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "detail": "🔰 سکوت در برابر اتهام؛ شـکایت از منتقد؟! |منتشر شده در شماره 6 اردکان گزارش| مدیر رسانه خبری «اردکان امروز» در نشست خبری مؤسسه فرهنگی افق کویر از شکایتی تازه خبر داد. همین کافی بود تا سراغ ماجرا برویم و ببینیم چه کسی و چرا از «اردکان امروز» شکایت کرده است؛ رسانه‌ای پربازدید با مدیری باتجربه، اهل مطالعه و برخوردار از نگاهی انتقادی و منصفانه. • پیگیری‌ها نشان داد که باز هم آقای مصطفی پوردهقان، نماینده اردکان، به‌جای پا",
+      "location": "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)",
+      "evidence": [
+        "public Telegram preview",
+        "Ardakan keyword in same public post"
+      ],
+      "url": "https://t.me/s/ardakaneemrooz_ir",
+      "verification": "needs_review",
+      "confidence": "medium",
+      "public_evidence_score": 60,
       "locality_claim": "candidate_not_confirmed",
       "access_scope": "public_post"
     }
