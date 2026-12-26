@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "metrics": {
-    "candidate_records": 3540,
-    "canonical_entities": 3525,
+    "candidate_records": 3542,
+    "canonical_entities": 3527,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3548,7 +3548,9 @@
     "3536": "scie-entity-03522",
     "3537": "scie-entity-03523",
     "3538": "scie-entity-03524",
-    "3539": "scie-entity-03525"
+    "3539": "scie-entity-03525",
+    "3540": "scie-entity-03526",
+    "3541": "scie-entity-03527"
   },
   "entities": [
     {
@@ -107523,6 +107525,64 @@
       "primary_name": "والمسلمین محمدی گلپایگانی",
       "aliases": [
         "والمسلمین محمدی گلپایگانی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03526",
+      "candidate_indexes": [
+        3540
+      ],
+      "record_count": 1,
+      "primary_name": "مسئولی که پی‌درپی گزارش",
+      "aliases": [
+        "مسئولی که پی‌درپی گزارش"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03527",
+      "candidate_indexes": [
+        3541
+      ],
+      "record_count": 1,
+      "primary_name": "پوردهقان نیست",
+      "aliases": [
+        "پوردهقان نیست"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
