@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26",
-  "candidate_count": 3542,
+  "generated_at": "2026-12-27",
+  "candidate_count": 3543,
   "metrics": {
-    "unique_name_keys": 3445,
+    "unique_name_keys": 3446,
     "possible_duplicate_groups": 91,
     "variant_duplicate_groups": 21,
     "stable_identifier_duplicate_groups": 15,
     "quality_strong": 5,
-    "quality_medium": 3450,
+    "quality_medium": 3451,
     "quality_weak": 87,
     "shared_organization_groups": 102,
     "shared_location_groups": 7,
-    "evidence_items": 8297,
+    "evidence_items": 8299,
     "organizations_detected": 236,
     "locations_detected": 11
   },
   "sources": {
     "OpenAlex Discovery": 1675,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1669,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1670,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub Discovery": 65,
@@ -56,7 +56,7 @@
     "مدیریت و جامعه": 130,
     "فرهنگ و هنر": 29,
     "فنی و مهندسی": 113,
-    "ظرفیت اجتماعی": 212,
+    "ظرفیت اجتماعی": 213,
     "دانش و دانشگاه": 375,
     "کاندیدای معرفی‌شده به اطلس": 1
   },
@@ -125,12 +125,12 @@
     "query: بهزادی مقدم": 5,
     "lead: محمود فرزان": 1,
     "query: محمود فرزان": 1,
-    "public Telegram preview": 1658,
+    "public Telegram preview": 1659,
     "Ardakan keyword in same public post": 613,
     "public author profile": 1383,
     "lead: دشتی اردکانی": 1,
     "query: دشتی اردکانی": 1,
-    "professional name in an Ardakan-focused public channel": 1045
+    "professional name in an Ardakan-focused public channel": 1046
   },
   "possible_duplicates": [
     {
@@ -56872,6 +56872,22 @@
         "location",
         "named_source"
       ]
+    },
+    {
+      "candidate_index": 3542,
+      "score": 55,
+      "evidence_strength": "medium",
+      "verification": "needs_review",
+      "evidence_count": 2,
+      "has_location": true,
+      "has_organization": false,
+      "reasons": [
+        "source_url",
+        "evidence:2",
+        "ardakan_signal",
+        "location",
+        "named_source"
+      ]
     }
   ],
   "organization_links": [
@@ -60003,9 +60019,10 @@
         3538,
         3539,
         3540,
-        3541
+        3541,
+        3542
       ],
-      "count": 1658
+      "count": 1659
     }
   ],
   "notice": "Signals are analytical candidates, not verified identities or relationships."
