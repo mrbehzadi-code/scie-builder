@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T07:47:28Z",
+  "generated_at": "2026-12-28T08:50:10Z",
   "target": 5000,
-  "pool_size": 3543,
+  "pool_size": 3544,
   "new_records": 1,
   "records_in_snapshot_by_source": {
     "GitHub Discovery": 65,
@@ -10,7 +10,7 @@
     "دانشگاه‌های داخلی و خارجی": 1,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1670
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1671
   },
   "telegram": [
     {
@@ -34,7 +34,7 @@
     {
       "url": "https://t.me/s/ardakaneemrooz_ir",
       "pages": 240,
-      "records": 392,
+      "records": 388,
       "status": "ok"
     },
     {
@@ -282,7 +282,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4054",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -352,7 +352,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4113",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -847,7 +847,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4545",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -1187,7 +1187,7 @@
     {
       "platform": "eitaa",
       "url": "https://eitaa.com/Pourdehghan_ir/4789",
-      "result": "no person name in public metadata"
+      "result": "The read operation timed out"
     },
     {
       "platform": "eitaa",
@@ -1437,7 +1437,7 @@
     {
       "platform": "instagram",
       "url": "https://www.instagram.com/tvelayat_tehran/",
-      "result": "HTTP Error 429: Too Many Requests"
+      "result": "no Ardakan signal in public metadata"
     }
   ],
   "policy": "Public pages/metadata only; no login or private-content access."
