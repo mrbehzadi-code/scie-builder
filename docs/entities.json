@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "metrics": {
-    "candidate_records": 3544,
-    "canonical_entities": 3529,
+    "candidate_records": 3546,
+    "canonical_entities": 3531,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3552,7 +3552,9 @@
     "3540": "scie-entity-03526",
     "3541": "scie-entity-03527",
     "3542": "scie-entity-03528",
-    "3543": "scie-entity-03529"
+    "3543": "scie-entity-03529",
+    "3544": "scie-entity-03530",
+    "3545": "scie-entity-03531"
   },
   "entities": [
     {
@@ -107643,6 +107645,64 @@
       "primary_name": "طاهر رحیمی در نقد",
       "aliases": [
         "طاهر رحیمی در نقد"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03530",
+      "candidate_indexes": [
+        3544
+      ],
+      "record_count": 1,
+      "primary_name": "حامد هوشنگ",
+      "aliases": [
+        "حامد هوشنگ"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03531",
+      "candidate_indexes": [
+        3545
+      ],
+      "record_count": 1,
+      "primary_name": "والمسلمین طلائی",
+      "aliases": [
+        "والمسلمین طلائی"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
