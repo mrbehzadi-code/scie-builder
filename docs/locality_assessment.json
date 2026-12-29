@@ -1,7 +1,7 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3183,
+    "insufficient": 3185,
     "possible": 345,
     "probable": 14,
     "confirmed_by_human": 1,
@@ -53740,6 +53740,32 @@
     {
       "candidate_index": 3543,
       "name": "طاهر رحیمی در نقد",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3544,
+      "name": "حامد هوشنگ",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3545,
+      "name": "والمسلمین طلائی",
       "score": 10,
       "status": "insufficient",
       "reasons": [

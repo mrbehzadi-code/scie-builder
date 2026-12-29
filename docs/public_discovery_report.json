@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T08:38:52Z",
+  "generated_at": "2026-12-29T08:42:20Z",
   "target": 5000,
   "queries": 330,
-  "search_results": 3034,
+  "search_results": 2907,
   "accepted_candidates": 122,
   "new_records": 0,
-  "pool_size": 3543,
+  "pool_size": 3544,
   "by_source": {
     "OpenAlex Discovery": 1675,
-    "کانال‌ها و گروه‌های عمومی تلگرام": 1670,
+    "کانال‌ها و گروه‌های عمومی تلگرام": 1671,
     "وب عمومی و رسانه‌ها": 106,
     "پایگاه‌های رسمی و سازمانی": 3,
     "GitHub Discovery": 65,
