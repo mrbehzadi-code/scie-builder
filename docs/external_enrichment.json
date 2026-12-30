@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29",
-  "candidate_count": 3546,
+  "generated_at": "2026-12-30",
+  "candidate_count": 3547,
   "metrics": {
     "openalex_skipped": 1691,
-    "unsupported_or_missing_id": 1783,
+    "unsupported_or_missing_id": 1784,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3474
+    "skipped_total": 3475
   },
   "failures": {},
   "profiles": [
@@ -30950,6 +30950,13 @@
     {
       "candidate_index": 3545,
       "name": "والمسلمین طلائی",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3546,
+      "name": "پوردهقان نگاهی به وضعیت",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}
