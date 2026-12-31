@@ -1,8 +1,8 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3186,
-    "possible": 345,
+    "insufficient": 3187,
+    "possible": 346,
     "probable": 14,
     "confirmed_by_human": 1,
     "confirmed": 1
@@ -53779,6 +53779,36 @@
     {
       "candidate_index": 3546,
       "name": "پوردهقان نگاهی به وضعیت",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3547,
+      "name": "دکتر دهقانی",
+      "score": 35,
+      "status": "possible",
+      "reasons": [
+        {
+          "signal": "شهرستان اردکان",
+          "weight": 25
+        },
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3548,
+      "name": "وجیهه کارگر فوق تخضض",
       "score": 10,
       "status": "insufficient",
       "reasons": [
