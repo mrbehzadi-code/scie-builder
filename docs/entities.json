@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "metrics": {
-    "candidate_records": 3547,
-    "canonical_entities": 3532,
+    "candidate_records": 3549,
+    "canonical_entities": 3534,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3555,7 +3555,9 @@
     "3543": "scie-entity-03529",
     "3544": "scie-entity-03530",
     "3545": "scie-entity-03531",
-    "3546": "scie-entity-03532"
+    "3546": "scie-entity-03532",
+    "3547": "scie-entity-03533",
+    "3548": "scie-entity-03534"
   },
   "entities": [
     {
@@ -107733,6 +107735,64 @@
       "primary_name": "پوردهقان نگاهی به وضعیت",
       "aliases": [
         "پوردهقان نگاهی به وضعیت"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03533",
+      "candidate_indexes": [
+        3547
+      ],
+      "record_count": 1,
+      "primary_name": "دکتر دهقانی",
+      "aliases": [
+        "دکتر دهقانی"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03534",
+      "candidate_indexes": [
+        3548
+      ],
+      "record_count": 1,
+      "primary_name": "وجیهه کارگر فوق تخضض",
+      "aliases": [
+        "وجیهه کارگر فوق تخضض"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"

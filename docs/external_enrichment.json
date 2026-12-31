@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30",
-  "candidate_count": 3547,
+  "generated_at": "2026-12-31",
+  "candidate_count": 3549,
   "metrics": {
     "openalex_skipped": 1691,
-    "unsupported_or_missing_id": 1784,
+    "unsupported_or_missing_id": 1786,
     "openalex_reused": 7,
     "github_reused": 65,
     "errors": 0,
     "enriched_total": 72,
-    "skipped_total": 3475
+    "skipped_total": 3477
   },
   "failures": {},
   "profiles": [
@@ -30957,6 +30957,20 @@
     {
       "candidate_index": 3546,
       "name": "پوردهقان نگاهی به وضعیت",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3547,
+      "name": "دکتر دهقانی",
+      "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
+      "status": "skipped",
+      "data": {}
+    },
+    {
+      "candidate_index": 3548,
+      "name": "وجیهه کارگر فوق تخضض",
       "provider": "کانال‌ها و گروه‌های عمومی تلگرام",
       "status": "skipped",
       "data": {}
