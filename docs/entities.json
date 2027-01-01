@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "metrics": {
-    "candidate_records": 3549,
-    "canonical_entities": 3534,
+    "candidate_records": 3551,
+    "canonical_entities": 3536,
     "records_collapsed": 15,
     "same_person_pairs_applied": 15,
     "multi_record_entities": 15,
@@ -3557,7 +3557,9 @@
     "3545": "scie-entity-03531",
     "3546": "scie-entity-03532",
     "3547": "scie-entity-03533",
-    "3548": "scie-entity-03534"
+    "3548": "scie-entity-03534",
+    "3549": "scie-entity-03535",
+    "3550": "scie-entity-03536"
   },
   "entities": [
     {
@@ -107793,6 +107795,64 @@
       "primary_name": "وجیهه کارگر فوق تخضض",
       "aliases": [
         "وجیهه کارگر فوق تخضض"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03535",
+      "candidate_indexes": [
+        3549
+      ],
+      "record_count": 1,
+      "primary_name": "والمسلمین سیداسماعیل شاکر",
+      "aliases": [
+        "والمسلمین سیداسماعیل شاکر"
+      ],
+      "sources": [
+        "کانال‌ها و گروه‌های عمومی تلگرام"
+      ],
+      "source_urls": [
+        "https://t.me/s/ardakaneemrooz_ir"
+      ],
+      "organizations": [],
+      "locations": [
+        "اردکان (شاهد متنی؛ نیازمند راستی‌آزمایی)"
+      ],
+      "identifiers": {
+        "openalex_ids": [],
+        "github_usernames": [],
+        "orcids": []
+      },
+      "external_enriched_records": 0,
+      "identity_status": "SINGLE_CANDIDATE",
+      "human_review_required": true
+    },
+    {
+      "entity_id": "scie-entity-03536",
+      "candidate_indexes": [
+        3550
+      ],
+      "record_count": 1,
+      "primary_name": "سفیر برای استفاده از",
+      "aliases": [
+        "سفیر برای استفاده از"
       ],
       "sources": [
         "کانال‌ها و گروه‌های عمومی تلگرام"
