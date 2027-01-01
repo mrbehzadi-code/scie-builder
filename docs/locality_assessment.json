@@ -1,7 +1,7 @@
 {
   "schema": "scie-locality-assessment-v1",
   "counts": {
-    "insufficient": 3187,
+    "insufficient": 3189,
     "possible": 346,
     "probable": 14,
     "confirmed_by_human": 1,
@@ -53809,6 +53809,32 @@
     {
       "candidate_index": 3548,
       "name": "وجیهه کارگر فوق تخضض",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3549,
+      "name": "والمسلمین سیداسماعیل شاکر",
+      "score": 10,
+      "status": "insufficient",
+      "reasons": [
+        {
+          "signal": "حداقل سه میدان مستقل",
+          "weight": 10
+        }
+      ],
+      "needs_human_review": true
+    },
+    {
+      "candidate_index": 3550,
+      "name": "سفیر برای استفاده از",
       "score": 10,
       "status": "insufficient",
       "reasons": [
